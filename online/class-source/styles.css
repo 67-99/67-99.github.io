@@ -197,8 +197,11 @@ nav * {
 .file-icon-txt { color: #6c757d; }        /* 文本 */
 .file-icon-docx { color: #2b5797; }       /* Word 蓝 */
 .file-icon-xlsx { color: #1e7145; }       /* Excel 绿 */
-.file-icon-pdf { color: #d32f2f; }        /* 红 (预留) */
-.file-icon-default { color: #11998e; }    /* 其他 */
+.file-icon-ppt { color: #d24726; }        /* PowerPoint 橙 */
+.file-icon-pdf { color: #d32f2f; }        /* PDF 红 */
+.file-icon-zip { color: #2b6cb0; }        /* ZIP 蓝 */
+.file-icon-7z { color: #2f855a; }         /* 7z 绿 */
+.file-icon-default { color: #11998e; }    /* 未知：带问号文件 */
 
 .file-name {
     font-weight: 500;

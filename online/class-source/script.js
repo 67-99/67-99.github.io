@@ -35,11 +35,17 @@ async function getFileSize(url) {
 function getFileIconInfo(type) {
     const lower = (type || '').toLowerCase();
     switch (lower) {
+        case 'doc': 
+        case 'docx': return { class: 'fa-solid fa-file-word', colorClass: 'file-icon-docx' };
+        case 'xls': 
+        case 'xlsx': return { class: 'fa-solid fa-file-excel', colorClass: 'file-icon-xlsx' };
+        case 'ppt':
+        case 'pptx': return { class: 'fa-solid fa-file-powerpoint', colorClass: 'file-icon-ppt' };
         case 'txt':  return { class: 'fa-solid fa-file-lines', colorClass: 'file-icon-txt' };
-        case 'docx': return { class: 'fa-solid fa-file-word',   colorClass: 'file-icon-docx' };
-        case 'xlsx': return { class: 'fa-solid fa-file-excel',  colorClass: 'file-icon-xlsx' };
-        case 'pdf':  return { class: 'fa-solid fa-file-pdf',    colorClass: 'file-icon-pdf' };
-        default:     return { class: 'fa-solid fa-file',        colorClass: 'file-icon-default' };
+        case 'pdf':  return { class: 'fa-solid fa-file-pdf', colorClass: 'file-icon-pdf' };
+        case 'zip':  return { class: 'fa-solid fa-file-zipper', colorClass: 'file-icon-zip' };
+        case '7z':   return { class: 'fa-solid fa-file-zipper', colorClass: 'file-icon-7z' };
+        default:     return { class: 'fa-solid fa-file', colorClass: 'file-icon-default' };
     }
 }
 
