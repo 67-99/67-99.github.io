@@ -189,6 +189,21 @@ function validateQuestions(questions, sourceName = '题库') {
     return { valid: errors.length === 0, errors };
 }
 
+// ---------- Markdown 图片（![说明](data:image/png;base64,...)） ----------
+const MD_IMAGE_RE = /!\[([^\]]*)\]\(([^)\s]+)\)/g;
+
+function escapeAttr(text) {
+    return String(text)
+        .replace(/&/g, '&amp;')
+        .replace(/"/g, '&quot;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+}
+
+function renderImageTag(alt, url) {
+    return `<img class="md-image" src="${escapeAttr(url)}" alt="${escapeAttr(alt)}" loading="lazy">`;
+}
+
 // ---------- Markdown 渲染 ----------
 function renderMarkdown(text) {
     if (!text) return '';
@@ -240,8 +255,22 @@ function renderMarkdown(text) {
     }
     html = processedLines.join('\n');
 
-    html = html.replace(/`([^`]+)`/g, (m, code) => `<code>${escapeHtml(code)}</code>`);
+    // 行内代码先占位，避免其中的 `![...](...)` 被误当成图片
+    const inlineCodes = [];
+    html = html.replace(/`([^`]+)`/g, (m, code) => {
+        const placeholder = `__INLINECODE_${inlineCodes.length}__`;
+        inlineCodes.push(`<code>${escapeHtml(code)}</code>`);
+        return placeholder;
+    });
+
+    // 图片：表格/代码块处理之后替换
+    html = html.replace(MD_IMAGE_RE, (m, alt, url) => renderImageTag(alt, url));
+
     html = html.replace(/\n/g, '<br>');
+
+    inlineCodes.forEach((code, i) => {
+        html = html.replace(`__INLINECODE_${i}__`, () => code);
+    });
 
     codeBlocks.forEach(block => {
         if (block.type === 'code') {
@@ -289,10 +318,63 @@ function renderTable(rows) {
 }
 
 function renderInlineMarkdown(text) {
-    let html = escapeHtml(text);
+    // 先抽出图片，避免被 escapeHtml 转义成普通文本
+    const images = [];
+    let html = text.replace(MD_IMAGE_RE, (m, alt, url) => {
+        const placeholder = `@@MDIMG_${images.length}@@`;
+        images.push(renderImageTag(alt, url));
+        return placeholder;
+    });
+    html = escapeHtml(html);
     html = html.replace(/`([^`]+)`/g, (m, code) => `<code>${escapeHtml(code)}</code>`);
     html = html.replace(/\n/g, '<br>');
+    images.forEach((tag, i) => {
+        html = html.replace(`@@MDIMG_${i}@@`, () => tag);
+    });
     return html;
+}
+
+// ---------- 图片点击放大 ----------
+let lightboxEl = null;
+
+function ensureLightbox() {
+    if (lightboxEl) return lightboxEl;
+    lightboxEl = document.createElement('div');
+    lightboxEl.className = 'image-lightbox';
+    lightboxEl.setAttribute('role', 'dialog');
+    lightboxEl.setAttribute('aria-label', '图片预览');
+    lightboxEl.appendChild(document.createElement('img'));
+    lightboxEl.addEventListener('click', closeImageLightbox);
+    document.body.appendChild(lightboxEl);
+    return lightboxEl;
+}
+
+function openImageLightbox(src, alt) {
+    const el = ensureLightbox();
+    const img = el.querySelector('img');
+    img.src = src;
+    img.alt = alt || '';
+    el.classList.add('active');
+}
+
+function closeImageLightbox() {
+    if (!lightboxEl || !lightboxEl.classList.contains('active')) return;
+    lightboxEl.classList.remove('active');
+    lightboxEl.querySelector('img').removeAttribute('src');
+}
+
+function setupImageZoom() {
+    // 用捕获阶段拦截：点在选项里的图片上时，不会顺带选中该选项
+    document.addEventListener('click', (e) => {
+        const img = e.target && e.target.closest ? e.target.closest('img.md-image') : null;
+        if (!img) return;
+        e.preventDefault();
+        e.stopPropagation();
+        openImageLightbox(img.currentSrc || img.src, img.alt);
+    }, true);
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeImageLightbox();
+    });
 }
 
 function handleMermaidFallback(container) {
@@ -350,6 +432,7 @@ async function init() {
     btnManage.addEventListener('click', showManagePage);
     btnBackFromManage.addEventListener('click', () => showPage('title'));
     btnClearAllCache.addEventListener('click', clearAllCache);
+    setupImageZoom();
 }
 
 // ============ 刷新题库下拉列表 ============

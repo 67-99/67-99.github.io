@@ -113,7 +113,7 @@ answer 格式：
 }
 ```
 
-## 五、题目内容中的 Markdown 支持（含表格、代码块、Mermaid）
+## 五、题目内容中的 Markdown 支持（含表格、代码块、Mermaid、图片）
 
 在 `question`（题目描述）和 `options`（选项文本）中，除了使用 `$...$` 包裹 LaTeX 公式外，还可以使用以下 Markdown 语法，程序会自动渲染为对应格式（渲染失败时会有备选显示）。
 
@@ -122,6 +122,7 @@ answer 格式：
 | `` `代码` `` | 行内代码，显示为等宽字体，不会处理其中的 LaTeX |
 | ```` ```语言标签 ... ``` ```` | 代码块，支持多种语言标签；若标签为 `mermaid`，则尝试渲染为 Mermaid 图表（见下文） |
 | `\| 列1 \| 列2 \|`<br>`\| --- \| --- \|`<br>`\| 数据1 \| 数据2 \|` | 标准 Markdown 表格（支持对齐符号 `:---`、`:---:`、`---:`），渲染为带边框的 HTML 表格 |
+| `![说明](data:image/png;base64,...)` | 图片，图片以 base64 编码内嵌在 JSON 中（详见下文“图片支持”） |
 
 **注意事项**：
 - 表格必须包含表头行、分隔行（含 `---`）和数据行，每行都以 `|` 开头和结尾。
@@ -143,6 +144,38 @@ answer 格式：
   "question": "根据下图选择正确的描述：\n```mermaid\ngraph TD\n A[开始] --> B{判断}\n B -->|是| C[处理]\n B -->|否| D[结束]\n```",
   "options": ["流程包含分支", "流程无循环"],
   "answer": "流程包含分支"
+}
+```
+
+### 图片支持
+
+在 `question`（题干）、`options`（选项）、`option_explanations`（选项解析）、`explanation`（全局解析）等所有支持 Markdown 的文本中，都可以用标准 Markdown 图片语法插入图片：
+
+```
+![图片说明](data:image/png;base64,<base64 编码>)
+```
+
+- 图片以 **base64 编码（data URI）** 直接写在 JSON 字符串中，不引用外部文件，也不支持本地路径
+- 支持的 MIME 类型：`image/png`、`image/jpeg`、`image/gif`、`image/webp`、`image/svg+xml`
+- 图片自适应显示（最大宽不超过容器宽度、最大高约 420px）；**点击图片会弹层放大**，点击任意处或按 `Esc` 关闭
+- `![...]` 中的文字为图片说明（alt），可留空；不要在说明中使用反引号 `` ` ``、方括号 `[` `]`；放在表格单元格内时说明中不能包含 `|`
+- 图片语法不要写进反引号行内代码或代码块中，否则会原样显示为文本
+- base64 字符串写成一整行，不要插入换行或空格；其中的 `+`、`/`、`=` 在 JSON 字符串中无需转义
+- `data:image/...;base64,` 前缀不能省略（只写纯 base64 无法显示）
+- 编码后的图片内嵌在题库 JSON 中会显著增大文件体积，建议先压缩图片（或适当缩小尺寸）再编码
+- 图片内容会参与题库哈希计算：换图/改图后该题库的缓存键（名称+哈希）会变化，旧缓存不会自动沿用
+- ⚠️ 图片显示目前仅网页版（`online/revise-system`）支持，Python 桌面版尚未支持
+
+**示例**（下例为 1×1 占位图，实际使用时替换成完整的 base64 数据；注意题干中换行写作 `\n`）：
+
+```json
+{
+  "id": 8,
+  "type": "single",
+  "question": "如图所示，该图形表示的是哪个函数？\n![函数图像](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==)",
+  "options": ["$y=x^2$", "$y=|x|$"],
+  "answer": "$y=x^2$",
+  "explanation": "题干图片可直接内嵌在解析中：\n![解析配图](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==)"
 }
 ```
 
