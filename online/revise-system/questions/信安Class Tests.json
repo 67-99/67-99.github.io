@@ -3,37 +3,42 @@
   {
    "id": "T02Q01a",
    "type": "fill",
-   "question": "[Topic 2 · Q1a] Matching — Asset: ____",
-   "answer": "Patient records"
+   "question": "[Topic 2 · Q1a] Match the following examples to relevant items for assessing information security risks in the context of the IT systems in the NHS (National Health Service).\nAnswers to choose from: Patient records, Ransomware, Criminal organisation, Bug in outdated operating system, Update operating system.\nAsset: ____",
+   "answer": "Patient records",
+   "explanation": "匹配题：Asset（资产）是组织需要保护的有价值对象；NHS 场景下患者记录（Patient records）就是核心信息资产。完整对应：Asset—Patient records（患者记录）；Threat—Ransomware（勒索软件）；Threat Agent—Criminal organisation（犯罪组织）；Vulnerability—Bug in outdated operating system（过时操作系统的漏洞）；Countermeasure—Update operating system（更新操作系统）。"
   },
   {
    "id": "T02Q01b",
    "type": "fill",
-   "question": "[Topic 2 · Q1b] Matching — Threat: ____",
-   "answer": "Ransomware"
+   "question": "[Topic 2 · Q1b] Match the following examples to relevant items for assessing information security risks in the context of the IT systems in the NHS (National Health Service).\nAnswers to choose from: Patient records, Ransomware, Criminal organisation, Bug in outdated operating system, Update operating system.\nThreat: ____",
+   "answer": "Ransomware",
+   "explanation": "匹配题：Threat（威胁）是可能造成损害的潜在原因；针对 NHS 信息系统，勒索软件（Ransomware）是典型威胁。完整对应：Asset—Patient records；Threat—Ransomware；Threat Agent—Criminal organisation；Vulnerability—Bug in outdated operating system；Countermeasure—Update operating system。"
   },
   {
    "id": "T02Q01c",
    "type": "fill",
-   "question": "[Topic 2 · Q1c] Matching — Threat Agent: ____",
-   "answer": "Criminal organisation"
+   "question": "[Topic 2 · Q1c] Match the following examples to relevant items for assessing information security risks in the context of the IT systems in the NHS (National Health Service).\nAnswers to choose from: Patient records, Ransomware, Criminal organisation, Bug in outdated operating system, Update operating system.\nThreat Agent: ____",
+   "answer": "Criminal organisation",
+   "explanation": "匹配题：Threat Agent（威胁主体/攻击者）是发起威胁的人或组织；本例中是犯罪组织（Criminal organisation）。完整对应：Asset—Patient records；Threat—Ransomware；Threat Agent—Criminal organisation；Vulnerability—Bug in outdated operating system；Countermeasure—Update operating system。"
   },
   {
    "id": "T02Q01d",
    "type": "fill",
-   "question": "[Topic 2 · Q1d] Matching — Vulnerability: ____",
-   "answer": "Bug in outdated operating system"
+   "question": "[Topic 2 · Q1d] Match the following examples to relevant items for assessing information security risks in the context of the IT systems in the NHS (National Health Service).\nAnswers to choose from: Patient records, Ransomware, Criminal organisation, Bug in outdated operating system, Update operating system.\nVulnerability: ____",
+   "answer": "Bug in outdated operating system",
+   "explanation": "匹配题：Vulnerability（漏洞/弱点）是可能被威胁利用的缺陷；本例中为过时操作系统的漏洞（Bug in outdated operating system）。完整对应：Asset—Patient records；Threat—Ransomware；Threat Agent—Criminal organisation；Vulnerability—Bug in outdated operating system；Countermeasure—Update operating system。"
   },
   {
    "id": "T02Q01e",
    "type": "fill",
-   "question": "[Topic 2 · Q1e] Matching — Countermeasure: ____",
-   "answer": "Update operating system"
+   "question": "[Topic 2 · Q1e] Match the following examples to relevant items for assessing information security risks in the context of the IT systems in the NHS (National Health Service).\nAnswers to choose from: Patient records, Ransomware, Criminal organisation, Bug in outdated operating system, Update operating system.\nCountermeasure: ____",
+   "answer": "Update operating system",
+   "explanation": "匹配题：Countermeasure（对策/控制措施）是降低风险的措施；本例中为更新操作系统（Update operating system）。完整对应：Asset—Patient records；Threat—Ransomware；Threat Agent—Criminal organisation；Vulnerability—Bug in outdated operating system；Countermeasure—Update operating system。"
   },
   {
    "id": "T02Q02",
    "type": "multiple",
-   "question": "[Topic 2 · Q2] Ways to view information security:",
+   "question": "[Topic 2 · Q2] Which of the following are ways in which we can view information security (select all that apply)?",
    "options": [
     "Risk mitigation",
     "Policy compliance",
@@ -43,26 +48,28 @@
    "answer": [
     "Risk mitigation",
     "Policy compliance"
-   ]
+   ],
+   "explanation": "答案是 Risk mitigation（风险缓解）与 Policy compliance（政策合规）：把信息安全看作“缓解风险”或“满足政策合规”两种视角。Risk assessment（风险评估）是识别/分析风险的过程；Intended environment（预期环境）不是该题所述的视角。"
   },
   {
    "id": "T02Q03",
    "type": "single",
-   "question": "[Topic 2 · Q3] Some of the threat agents in information security:",
+   "question": "[Topic 2 · Q3] What are some of the threat agents in information security?",
    "options": [
     "Competitors, nation states and script kiddies",
     "Pickpockets, fraudsters and dictators",
     "Friends' photos, family recipes and personal data",
     "Earthquakes, accidents and war"
    ],
-   "answer": "Competitors, nation states and script kiddies"
+   "answer": "Competitors, nation states and script kiddies",
+   "explanation": "Threat agents（威胁主体）指可能发起攻击的行为者：Competitors（竞争对手）、nation states（民族国家/国家行为体）和 script kiddies（脚本小子，技术有限但使用现成工具的攻击者）。地震/事故属于自然灾害或意外，好友照片/家庭食谱属于数据而非威胁主体，pickpockets/fraudsters 是一般罪犯而非本课程列举的威胁主体。"
   },
   {
    "id": "T02Q04",
    "type": "single",
    "question": "[Topic 2 · Q4] What is the risk associated with a vulnerability that has a probability of occurrence of once every four years and an impact cost of £100,000?",
    "answer": "£25,000/year",
-   "explanation": "风险 = 发生概率 × 影响 = (1/4) × £100,000 = £25,000/year。",
+   "explanation": "年度预期损失 ALE（Annualised Loss Expectancy，年度预期损失）= 发生概率 × 单次影响 = (1/4) × £100,000 = £25,000/year。£25/year 与“每四年一次、单次 £100,000”的量级明显不符；£75,000 与 £100,000 未按年化概率折算。",
    "options": [
     "£25/year",
     "£75,000/year",
@@ -73,7 +80,7 @@
   {
    "id": "T02Q05",
    "type": "multiple",
-   "question": "[Topic 2 · Q5] Types of security breaches:",
+   "question": "[Topic 2 · Q5] Which of the following are types of security breaches (select all that apply)?",
    "options": [
     "National",
     "Institutional",
@@ -83,7 +90,8 @@
    "answer": [
     "National",
     "Institutional"
-   ]
+   ],
+   "explanation": "课件把 security breach（安全事件/ breach）分为 National（国家级）与 Institutional（机构级/组织级）两类。Planetary（行星级）与 Military（军事级）是编造出来的干扰项，不是该分类。"
   },
   {
    "id": "T02Q06",
@@ -95,7 +103,8 @@
     "The system implementation meets the specification",
     "The system authentication meets the formalisation",
     "The system specification meets the implementation"
-   ]
+   ],
+   "explanation": "Correctness（正确性）在 policy compliance（政策合规）语境下指 system implementation（系统实现）满足 specification（系统规范/规约）。Formalisation（形式化）与 verification（验证）属于形式化方法阶段的术语，authentication（身份认证）与此无关。"
   },
   {
    "id": "T02Q07",
@@ -107,24 +116,26 @@
     "The former is about cybernetics and the latter about information",
     "They are synonyms"
    ],
-   "answer": "The former is about information systems and the latter about information in general"
+   "answer": "The former is about information systems and the latter about information in general",
+   "explanation": "cybersecurity（网络安全）关注信息**系统**（information systems，即网络/计算机系统本身）；information security（信息安全）保护的是广义的**信息**（information in general），不限于电子系统。二者不是包含关系，也不是同义词。"
   },
   {
    "id": "T02Q08",
    "type": "single",
-   "question": "[Topic 2 · Q8] The CIA properties of information security are:",
+   "question": "[Topic 2 · Q8] Which of the following are the CIA properties of information security?",
    "answer": "Confidentiality, Integrity, Availability",
    "options": [
     "Countermeasures, Impact, Attack",
     "Confidentiality, Integrity, Availability",
     "Confidentiality, Information, Availability",
     "Confidentiality, Integrity, Authenticity"
-   ]
+   ],
+   "explanation": "CIA 三要素：Confidentiality（机密性）、Integrity（完整性）、Availability（可用性）。Authenticity（真实性）是相关安全属性但不属于 CIA；Countermeasures/Impact/Attack 是风险评估词汇；Information 是泛称。"
   },
   {
    "id": "T02Q09",
    "type": "multiple",
-   "question": "[Topic 2 · Q9] Negative consequences for the attacked companies:",
+   "question": "[Topic 2 · Q9] Security hacks have negative consequences for the attacked companies in terms of which of the following (select all that apply)?",
    "options": [
     "Reputation",
     "Direct costs",
@@ -134,34 +145,37 @@
    "answer": [
     "Reputation",
     "Direct costs"
-   ]
+   ],
+   "explanation": "安全事件对公司的负面后果包括 Direct costs（直接成本，如修复、停机、法律费用）和 Reputation（声誉损失）。Identity theft（身份盗用）主要危害个人客户而非公司自身；International sanctions（国际制裁）并非此类事件的常见直接后果。"
   },
   {
    "id": "T02Q10",
    "type": "single",
-   "question": "[Topic 2 · Q10] The potential cause of an unwanted event that may harm assets is called:",
+   "question": "[Topic 2 · Q10] What is the potential cause of an unwanted event that may harm assets called?",
    "options": [
     "Threat",
     "Vulnerability",
     "Risk",
     "Attack"
    ],
-   "answer": "Threat"
+   "answer": "Threat",
+   "explanation": "Threat（威胁）= 可能危害资产的非预期事件的潜在原因；Vulnerability（漏洞/弱点）= 可被利用的缺陷；Risk（风险）= 威胁利用漏洞的可能性和影响；Attack（攻击）= 实际实施的利用行为。题干问的是“潜在原因”，故为 Threat。"
   },
   {
    "id": "T02Q11",
    "type": "single",
-   "question": "[Topic 2 · Q11] Most often, ransomware attackers demand payment in Bitcoin.",
+   "question": "[Topic 2 · Q11] True or False: Most often, ransomware attackers demand payment in Bitcoin.",
    "answer": "True",
    "options": [
     "True",
     "False"
-   ]
+   ],
+   "explanation": "正确（True）。勒索软件（ransomware）攻击者大多要求用 Bitcoin（比特币）等加密货币支付赎金，因为加密资产跨境转移快、较难追踪和冻结。"
   },
   {
    "id": "T03Q01",
    "type": "multiple",
-   "question": "[Topic 3 · Q1] In a secure encryption scheme, an attacker should never learn:",
+   "question": "[Topic 3 · Q1] What should an attacker Eve never learn in a secure encryption scheme (select all that apply)?",
    "options": [
     "Plaintext message",
     "The key",
@@ -171,7 +185,8 @@
    "answer": [
     "Plaintext message",
     "The key"
-   ]
+   ],
+   "explanation": "安全加密方案中，攻击者 Eve 绝不应获知 plaintext（明文）和 key（密钥）；ciphertext（密文）本身可以在信道上传送/被看到，并不保密；Bob 的 email address 不属于加密要保护的消息内容。"
   },
   {
    "id": "T03Q02",
@@ -183,7 +198,8 @@
     "26!",
     "100 septillion",
     "3"
-   ]
+   ],
+   "explanation": "Shift Cipher（移位密码）的 key space（密钥空间）是 26：密钥 k ∈ {0,…,25} 表示字母表循环移动多少位。26! 是单表替换密码（任意置换）的密钥数，100 septillion、3 都是干扰项。"
   },
   {
    "id": "T03Q03",
@@ -195,7 +211,8 @@
     "Dec(k,Enc(k,m))=m",
     "Algorithms Enc and Dec so that Enc: K x C -> M and Dec: K x M -> C",
     "Algorithms Enc and Dec so that Enc: K x M -> C and Dec: K x C -> M"
-   ]
+   ],
+   "explanation": "加密方案（encryption scheme）由两个算法 Enc（加密）与 Dec（解密）组成，密钥空间 K、消息空间 M、密文空间 C，满足 Enc: K × M → C、Dec: K × C → M。其他选项分别只是“明密文和密钥”的元素描述、正确性条件，或把映射方向写反。"
   },
   {
    "id": "T03Q04",
@@ -207,7 +224,8 @@
     "Enc(k,Dec(k,m)) = c",
     "Dec(m,Enc(c,k)) = k",
     "Enc(k,(Dec(k,m))) = c"
-   ]
+   ],
+   "explanation": "正确性（correctness）条件：对任意消息 m 和密钥 k，必须有 Dec(k, Enc(k,m)) = m（解密能还原加密前的明文）。其余写法把 Enc/Dec 的参数或方向弄反了。"
   },
   {
    "id": "T03Q05",
@@ -219,19 +237,21 @@
     "The plaintext message m",
     "The ciphertext message c",
     "The key k"
-   ]
+   ],
+   "explanation": "Kerckhoffs' Principle（柯克霍夫原则）：密码系统的安全性应只依赖于密钥（key）的保密，算法本身可以公开。因此唯一需要保密的是 The key k（密钥 k）。Dec、m、c 都可以公开或已知。"
   },
   {
    "id": "T03Q06",
    "type": "single",
-   "question": "[Topic 3 · Q6] The property of a cipher for which the adversary's uncertainty about a plaintext message m is the same before and after observing the ciphertext Enc(k,m):",
+   "question": "[Topic 3 · Q6] Which property of a cipher means that the adversary's uncertainty about a plaintext message m is the same before and after observing the ciphertext Enc(k,m)?",
    "options": [
     "Perfect Strangers",
     "Information Entropy",
     "Confidentiality",
     "Perfect Secrecy"
    ],
-   "answer": "Perfect Secrecy"
+   "answer": "Perfect Secrecy",
+   "explanation": "Perfect Secrecy（完美保密性）：观察密文 Enc(k,m) 前后，敌手对明文 m 的不确定性完全不变（密文不透露任何明文信息）。“Perfect Strangers”是干扰项；Information Entropy（信息熵）是度量工具；Confidentiality（机密性）是更宽泛的目标。"
   },
   {
    "id": "T03Q07",
@@ -243,7 +263,8 @@
     "k",
     "0",
     "t"
-   ]
+   ],
+   "explanation": "xor（异或）满足交换律、结合律，且 k xor k = 0，所以 k xor (k xor m) = (k xor k) xor m = m。这也是为什么一次性密码本解密时再异或同一个密钥就能还原明文。"
   },
   {
    "id": "T03Q08",
@@ -255,19 +276,21 @@
     "m2",
     "k xor m1",
     "m1 xor m2"
-   ]
+   ],
+   "explanation": "Enc(k,m1) xor Enc(k,m2) = (k xor m1) xor (k xor m2) = m1 xor m2：两次加密的密钥 k 相互抵消。因此重用密钥会泄露两条明文之间的异或关系，攻击者若知道 m1 就能恢复 m2。"
   },
   {
    "id": "T03Q09",
    "type": "single",
-   "question": "[Topic 3 · Q9] The model for a computationally bounded adversary:",
+   "question": "[Topic 3 · Q9] What is a model for a computationally bounded adversary?",
    "options": [
     "A poly-time Turing Machine",
     "A quantum computer",
     "A computer with limited memory",
     "A Multivac supercomputer"
    ],
-   "answer": "A poly-time Turing Machine"
+   "answer": "A poly-time Turing Machine",
+   "explanation": "计算有界敌手（computationally bounded adversary）抽象为多项式时间图灵机（poly-time Turing Machine）：只能做多项式步数的计算。量子计算机、内存有限、某个具体超级计算机都不是该计算模型的名称。"
   },
   {
    "id": "T03Q10",
@@ -279,7 +302,8 @@
     "CIA-secure",
     "Perfectly secret",
     "Computationally bounded"
-   ]
+   ],
+   "explanation": "CPA-secure（IND-CPA，选择明文攻击安全）：即使敌手能自行选择明文并得到对应密文，也无法区分挑战密文对应哪一个挑战明文。CIA-secure 是干扰词；Perfectly secret 是信息论上的完美保密（比计算安全更强）；Computationally bounded 是对敌手的约束而非安全定义名称。"
   },
   {
    "id": "T03Q11",
@@ -291,7 +315,8 @@
     "Shift cipher with K = {0,...,25}",
     "None of these"
    ],
-   "answer": "One-time pad with K = M"
+   "answer": "One-time pad with K = M",
+   "explanation": "M = C = 所有 26 个字母组成的 5 位字符串集合。One-time pad（一次性密码本）取 K = M 时，对任意 m 和任意 c，都存在密钥 k = m xor c ∈ K，使 Enc(k,m)=c（例如 HELLO → ALPHA 总能找到对应 k）。单表替换与移位密码是单表置换/循环移位，会保留字母的重复模式，而 HELLO（有重复 L）与 ALPHA（字母各不相同）模式不一致，无法实现该映射；“None”也不对。"
   },
   {
    "id": "T03Q12",
@@ -303,7 +328,8 @@
     "The scheme has the perfect secrecy property.",
     "The scheme is semantically secure."
    ],
-   "answer": "Security against ciphertext-only attacks is weaker than IND-CPA security."
+   "answer": "Security against ciphertext-only attacks is weaker than IND-CPA security.",
+   "explanation": "仅能抵抗 ciphertext-only attack（唯密文攻击）只说明在只看密文时安全，不能推出抗 chosen-plaintext attack（选择明文攻击）；IND-CPA（选择明文攻击下的不可区分性）严格更强，所以正确说法是“唯密文攻击安全弱于 IND-CPA 安全”。也不能据此推出 perfect secrecy 或语义安全。"
   },
   {
    "id": "T03Q13",
@@ -315,7 +341,8 @@
     "1",
     "6",
     "7"
-   ]
+   ],
+   "explanation": "由费马小定理，6 ≡ −1 (mod 7)，所以 $6^{1001} ≡ (−1)^{1001} ≡ −1 ≡ 6 \\pmod 7$。答案是 6（不是 1001、1 或 7）。"
   },
   {
    "id": "T04Q01",
@@ -327,12 +354,13 @@
     "They can be used to \"shorten\" the ciphertext",
     "They can be used to \"shorten\" the plaintext",
     "They can be used to make it more \"secure\""
-   ]
+   ],
+   "explanation": "PRNG（pseudo-random generator，伪随机数生成器）可以用一个较短的 seed（种子）生成很长的 keystream（密钥流），用来代替一次性密码本中的长随机密钥，所以课件说它能“缩短”一次性密码本所需的秘密（password/密钥）。它不会缩短明文或密文，也不是让方案“更安全”（OTP 本来就完美保密，PRNG 只是让密钥更易管理，代价是计算安全）。"
   },
   {
    "id": "T04Q02",
    "type": "multiple",
-   "question": "[Topic 4 · Q2] Why is RC4 no longer recommended for use:",
+   "question": "[Topic 4 · Q2] Why is RC4 no longer recommended for use (select all that apply)?",
    "options": [
     "Because some bytes of the output are biased.",
     "Because the first few bytes of output sometimes leak information about the key.",
@@ -342,19 +370,21 @@
    "answer": [
     "Because some bytes of the output are biased.",
     "Because the first few bytes of output sometimes leak information about the key."
-   ]
+   ],
+   "explanation": "RC4 是流密码（stream cipher），已发现输出字节有统计偏差（biased），且最初若干字节（first few bytes）会泄露密钥信息，所以不再推荐。不是“最后几字节泄露”，Mozilla/Microsoft 的弃用建议只是后果而非技术根因。"
   },
   {
    "id": "T04Q03",
    "type": "single",
-   "question": "[Topic 4 · Q3] A caveat of stream ciphers when encrypting multiple messages:",
+   "question": "[Topic 4 · Q3] What is a caveat of stream ciphers when encrypting multiple messages?",
    "options": [
     "You must not reuse the seeds",
     "They are inefficient",
     "They are too complex",
     "They must not be used"
    ],
-   "answer": "You must not reuse the seeds"
+   "answer": "You must not reuse the seeds",
+   "explanation": "流密码用 seed（种子）输入 PRNG 生成 keystream；同一条 keystream 绝不能重用，否则两条密文异或会抵消密钥流而泄露明文关系，所以必须保证每个消息用不同 seed（You must not reuse the seeds）。流密码本身并不低效或不必要地复杂。"
   },
   {
    "id": "T04Q04",
@@ -366,19 +396,22 @@
     "Sender Authenticity",
     "Non-repudiation"
    ],
-   "answer": "Confidentiality"
+   "answer": "Confidentiality",
+   "explanation": "流密码正确使用时提供 Confidentiality（机密性）：把明文与密钥流异或成密文。它本身不保证 Message Integrity（完整性）、Sender Authenticity（发送方真实性）或 Non-repudiation（不可否认性）——这些需要 MAC、签名等机制。"
   },
   {
    "id": "T05Q01a",
    "type": "fill",
-   "question": "[Topic 5 · Q1a] Matching — Pseudo-random generators: ____",
-   "answer": "Stream ciphers"
+   "question": "[Topic 5 · Q1a] Match the following types of symmetric key encryption systems to their mathematical counterparts.\nAnswers to choose from: Stream ciphers, Block ciphers.\nPseudo-random generators: ____",
+   "answer": "Stream ciphers",
+   "explanation": "匹配题：Pseudo-random generators（伪随机生成器，PRNG）输出伪随机比特流，对应 Stream ciphers（流密码）；Pseudo-random permutations（伪随机置换，PRP）是在固定长度分组上的可逆伪随机置换，对应 Block ciphers（分组密码，如 AES/DES）。"
   },
   {
    "id": "T05Q01b",
    "type": "fill",
-   "question": "[Topic 5 · Q1b] Matching — Pseudo-random permutations: ____",
-   "answer": "Block ciphers"
+   "question": "[Topic 5 · Q1b] Match the following types of symmetric key encryption systems to their mathematical counterparts.\nAnswers to choose from: Stream ciphers, Block ciphers.\nPseudo-random permutations: ____",
+   "answer": "Block ciphers",
+   "explanation": "匹配题：Pseudo-random permutations（伪随机置换，PRP）是一个分组长度上的可逆置换，对应 Block ciphers（分组密码）；Pseudo-random generators（伪随机生成器，PRNG）输出比特流，对应 Stream ciphers（流密码）。"
   },
   {
    "id": "T05Q02",
@@ -393,7 +426,8 @@
    "answer": [
     "DES",
     "AES"
-   ]
+   ],
+   "explanation": "常见的 block cipher（分组密码）是 DES（Data Encryption Standard，数据加密标准）和 AES（Advanced Encryption Standard，高级加密标准）。RC4 是流密码（stream cipher），不是分组密码；CIA 是安全三要素的缩写，是干扰项。"
   },
   {
    "id": "T05Q03",
@@ -405,12 +439,13 @@
     "Design flaw",
     "Reused keys"
    ],
-   "answer": "Short key"
+   "answer": "Short key",
+   "explanation": "DES 被认为已破（broken）的主要原因是 Short key（密钥太短）：有效密钥仅 56 位，可被穷举搜索。并不是理论上存在缺陷、设计错误或必然重用密钥。"
   },
   {
    "id": "T05Q04",
    "type": "multiple",
-   "question": "[Topic 5 · Q4] Block cipher modes of operation:",
+   "question": "[Topic 5 · Q4] Which are block cipher modes of operation (select all that apply)?",
    "options": [
     "Electronic Codebook (ECB)",
     "Cipher-Block Chaining (CBC)",
@@ -423,7 +458,7 @@
     "Counter (CTR)",
     "Output Feedback (OFB)"
    ],
-   "explanation": "PDF 只列出正确选项，未列出干扰项。"
+   "explanation": "四种都是 block cipher mode of operation（分组密码工作模式）：ECB（Electronic Codebook，电子密码本）、CBC（Cipher-Block Chaining，密码分组链接）、CTR（Counter，计数器模式）、OFB（Output Feedback，输出反馈模式）。"
   },
   {
    "id": "T05Q05",
@@ -435,7 +470,8 @@
     "Because it is too complex",
     "Because it does not work with multiple messages"
    ],
-   "answer": "Because it is not secure enough"
+   "answer": "Because it is not secure enough",
+   "explanation": "ECB（电子密码本）因确定性加密而不安全：相同的明文块总是得到相同的密文块，敌手能看出重复模式、重排或替换块。问题不在效率或复杂度，也不是“不能处理多消息”。"
   },
   {
    "id": "T05Q06",
@@ -447,12 +483,13 @@
     "Changes in plaintext require full recomputation",
     "Errors in a block only affect that block and the next"
    ],
-   "answer": "Encryption can be parallelized"
+   "answer": "Encryption can be parallelized",
+   "explanation": "题目问的是“NOT a property of CBC”。CBC（密码分组链接）：加密时每块依赖前一块密文，故加密不能并行；解密可并行；明文改动会导致后续块全部重算；错误会传播到当前块和下一块。因此“Encryption can be parallelized（加密可并行）”不是 CBC 的性质。"
   },
   {
    "id": "T05Q07",
    "type": "multiple",
-   "question": "[Topic 5 · Q7] Which of the following are properties of the CTR mode for block ciphers?",
+   "question": "[Topic 5 · Q7] Which of the following are properties of the CTR mode for block ciphers (select all that apply)?",
    "options": [
     "Encryption can be parallelized",
     "Decryption can be parallelized",
@@ -462,7 +499,8 @@
    "answer": [
     "Encryption can be parallelized",
     "Decryption can be parallelized"
-   ]
+   ],
+   "explanation": "CTR（计数器模式）把计数器值加密封成密钥流，再与明文异或：加密、解密都能并行，且某块出错只影响该块，不需要填充。选项中的“Changes in plaintext require full recomputation（改明文要整体重算）”和“错误只影响该块及其后一块”是 CBC 的性质，不是 CTR 的。"
   },
   {
    "id": "T05Q08",
@@ -474,7 +512,8 @@
     "DEC",
     "CR4"
    ],
-   "answer": "AES"
+   "answer": "AES",
+   "explanation": "AES（Advanced Encryption Standard，高级加密标准）取代了 DES。CIA 是机密性/完整性/可用性缩写；DEC 是 Digital Equipment Corporation（数字设备公司）的缩写；CR4 是杜撰的干扰项。"
   },
   {
    "id": "T06Q01",
@@ -486,12 +525,13 @@
     "Message authentication",
     "Message encode"
    ],
-   "answer": "Message digest"
+   "answer": "Message digest",
+   "explanation": "hash function（哈希函数/散列函数）的输出称为 message digest（消息摘要）。不是 message encrypt（消息加密）、message authentication（消息认证）或 message encode（消息编码）。"
   },
   {
    "id": "T06Q02",
    "type": "multiple",
-   "question": "[Topic 6 · Q2] Hash functions are used in:",
+   "question": "[Topic 6 · Q2] Where are hash functions used (select all that apply)?",
    "options": [
     "Encryption schemes",
     "Digital signatures",
@@ -502,12 +542,13 @@
     "Encryption schemes",
     "Digital signatures",
     "Password databases"
-   ]
+   ],
+   "explanation": "哈希函数用于 Encryption schemes（加密方案，如密钥派生、OAEP 填充）、Digital signatures（数字签名，先哈希消息再签名）、Password databases（口令数据库，保存口令哈希）。不存在“Digital XORs”这种用途。"
   },
   {
    "id": "T06Q03",
    "type": "multiple",
-   "question": "[Topic 6 · Q3] Which of the following are NOT properties of hash functions?",
+   "question": "[Topic 6 · Q3] Which of the following are NOT properties of hash functions (select all that apply)?",
    "options": [
     "Postimage resistant",
     "Collusion resistant",
@@ -518,12 +559,12 @@
     "Postimage resistant",
     "Collusion resistant"
    ],
-   "explanation": "题目问的是 NOT properties；PDF 将 Postimage resistant 与 Collusion resistant（原文拼写）标为正确。"
+   "explanation": "题目问的是 NOT properties。哈希函数的三项安全性质是 pre-image resistant（抗原像/单向性）、second-preimage resistant（抗第二原像）、collision resistant（抗碰撞性）。“Postimage resistant”是生造词，“Collusion resistant”把 collision 拼错（collusion 是共谋），都不是哈希函数性质。"
   },
   {
    "id": "T06Q04",
    "type": "multiple",
-   "question": "[Topic 6 · Q4] Which of the following hash functions are considered broken?",
+   "question": "[Topic 6 · Q4] Which of the following hash functions are considered broken (select all that apply)?",
    "options": [
     "MD5",
     "SHA1",
@@ -533,7 +574,8 @@
    "answer": [
     "MD5",
     "SHA1"
-   ]
+   ],
+   "explanation": "已被攻破的哈希函数包括 MD5（Message-Digest Algorithm 5，消息摘要算法 5）和 SHA1（Secure Hash Algorithm 1，安全哈希算法 1，已构造出实际碰撞）。SHA3 是较新的安全标准，MP3 是音频格式不是哈希函数。"
   },
   {
    "id": "T06Q05",
@@ -545,7 +587,8 @@
     "Manfred-Diffie Algorithm 5",
     "Message-Digest Advanced 5"
    ],
-   "answer": "Message-Digest Algorithm 5"
+   "answer": "Message-Digest Algorithm 5",
+   "explanation": "MD5 全称是 Message-Digest Algorithm 5（消息摘要算法第 5 版）。其他选项把 Message-Digest 改成 Decrypt、Manfred-Diffie 或 Advanced，均为干扰项。"
   },
   {
    "id": "T06Q06",
@@ -557,7 +600,8 @@
     "Yes, if the encryption is done in CBC mode, but not if it is done in ECB mode.",
     "Yes, for encryptions in both ECB mode and CBC mode."
    ],
-   "answer": "No, neither for encryptions in ECB mode nor in CBC mode."
+   "answer": "No, neither for encryptions in ECB mode nor in CBC mode.",
+   "explanation": "题目问敌手能否高效**解密**（恢复明文）。两种消息已知（全 0 和全 1），但密钥 k 未知：ECB 下虽然加密确定，但不知道 k 就无法计算任一消息的密文去比对；CBC 下还有随机 IV，更不可比。因此两种模式都不能解密（注意这与“能否区分两条已知消息的密文”是不同问题；这里问的是解密）。"
   },
   {
    "id": "T06Q07",
@@ -569,12 +613,13 @@
     "second-preimage resistant",
     "fast"
    ],
-   "answer": "pre-image resistant"
+   "answer": "pre-image resistant",
+   "explanation": "口令数据库保存的是口令哈希，攻击者拿到数据库后要反推口令，所以需要 pre-image resistant（原像抗性，由哈希求原像困难）。collision resistance（抗碰撞性）不是口令场景的主要需求；fast（快哈希）反而利于攻击者暴力破解，实际应用应使用慢哈希（如 bcrypt）。second-preimage resistance 也不是此处核心。"
   },
   {
    "id": "T07Q01",
    "type": "multiple",
-   "question": "[Topic 7 · Q1] Methods to keep passwords safe:",
+   "question": "[Topic 7 · Q1] Which of the following methods can be used to keep passwords safe (select all that apply)?",
    "options": [
     "Using a hardware security module",
     "Hashing the passwords",
@@ -584,7 +629,8 @@
    "answer": [
     "Using a hardware security module",
     "Hashing the passwords"
-   ]
+   ],
+   "explanation": "安全保存口令的方法：Using a hardware security module（硬件安全模块 HSM，在受保护硬件中校验/存储）和 Hashing the passwords（存哈希而不是明文）。Storing plaintext passwords（存明文）与 Keeping passwords in the cloud（随意放云端）都增加了泄露风险。"
   },
   {
    "id": "T07Q02",
@@ -596,12 +642,13 @@
     "Because of chosen plaintext attacks",
     "Because of collision attacks"
    ],
-   "answer": "Because of reverse lookup table attacks"
+   "answer": "Because of reverse lookup table attacks",
+   "explanation": "哈希口令仍不安全，主要是因为 reverse lookup table attack（反查表攻击）：攻击者预先计算常见口令的哈希并建立哈希→口令映射（包括彩虹表/字典），获得哈希后直接反查。它不是主动敌手攻击、选择明文攻击或碰撞攻击的直接描述。"
   },
   {
    "id": "T07Q03",
    "type": "multiple",
-   "question": "[Topic 7 · Q3] How to make password hashing more secure:",
+   "question": "[Topic 7 · Q3] How can you make password hashing more secure (select all that apply)?",
    "options": [
     "Using a large salt",
     "Using an inefficient hash function",
@@ -611,7 +658,8 @@
    "answer": [
     "Using a large salt",
     "Using an inefficient hash function"
-   ]
+   ],
+   "explanation": "加强口令哈希安全：Using a large salt（使用大盐值，令相同口令产生不同哈希、防预计算表）和 Using an inefficient hash function（故意使用慢哈希/低效哈希，提高暴力破解成本）。small salt 易被预计算；efficient/fast hash 便于攻击者高速尝试。"
   },
   {
    "id": "T08Q01",
@@ -623,7 +671,8 @@
     "Availability",
     "All of these"
    ],
-   "answer": "Integrity"
+   "answer": "Integrity",
+   "explanation": "MAC（Message Authentication Code，消息认证码）用于消息认证，保证数据 Integrity（完整性，未被修改）与来源真实性；不提供 Confidentiality（机密性）和 Availability（可用性），因此与 CIA 中 Integrity 最相关。"
   },
   {
    "id": "T08Q02",
@@ -635,7 +684,8 @@
     "A pair of tagging and validation algorithms",
     "A pair of typing and validation algorithms"
    ],
-   "answer": "A pair of tagging and verification algorithms"
+   "answer": "A pair of tagging and verification algorithms",
+   "explanation": "MAC 方案（MAC scheme）是一对算法：tagging（生成标签）和 verification（验证标签）。typing/validation 是拼写相近的干扰项。"
   },
   {
    "id": "T08Q03",
@@ -647,12 +697,13 @@
     "By giving an unseen pair of plaintext m and ciphertext c, such that dec(c)=enc(m)",
     "By giving an unseen pair of tag t and key k, such that vrfy(k,t)=true"
    ],
-   "answer": "By giving an unseen pair of plaintext m and tag t, such that vrfy(m,t)=true"
+   "answer": "By giving an unseen pair of plaintext m and tag t, such that vrfy(m,t)=true",
+   "explanation": "MAC 安全游戏中，敌手在获得若干 (m,t) 后要伪造未查询过的消息-标签对 (m,t)，使 vrfy(m,t)=true，即存在性伪造（existential forgery）。其他选项套用了加密方案的 dec/enc 语法，不是 MAC 的安全定义。"
   },
   {
    "id": "T08Q04",
    "type": "multiple",
-   "question": "[Topic 8 · Q4] What can be used to construct MACs?",
+   "question": "[Topic 8 · Q4] What can be used to construct MACs (select all that apply)?",
    "options": [
     "Block ciphers",
     "Cryptographic hash functions",
@@ -663,7 +714,8 @@
     "Block ciphers",
     "Cryptographic hash functions",
     "Pseudo-random permutations"
-   ]
+   ],
+   "explanation": "可用来构造 MAC 的原语：Block ciphers（分组密码，如 CBC-MAC/CMAC）、Cryptographic hash functions（密码学哈希，如 HMAC）、Pseudo-random permutations（伪随机置换 PRP，如基于 AES 的 MAC）。Shift ciphers（移位密码）太弱，不能用来构造安全 MAC。"
   },
   {
    "id": "T08Q05",
@@ -675,12 +727,13 @@
     "Mac then encrypt",
     "They are all equally strong"
    ],
-   "answer": "Encrypt then MAC"
+   "answer": "Encrypt then MAC",
+   "explanation": "同时保证机密性和完整性时，最稳妥的是 Encrypt then MAC（先加密，再对密文计算 MAC）：先验证 MAC 再解密，可避免填充预言机/选择密文等攻击。Encrypt and MAC（分别加密和 MAC）与 MAC then encrypt 都有已知弱点，不能说同样强。"
   },
   {
    "id": "T09Q01",
    "type": "multiple",
-   "question": "[Topic 9 · Q1] Common computer system vulnerabilities:",
+   "question": "[Topic 9 · Q1] What are common computer system vulnerabilities (select all that apply)?",
    "options": [
     "Social engineering",
     "Physical access to systems",
@@ -693,12 +746,12 @@
     "Application vulnerabilities",
     "Broken cryptographic primitives"
    ],
-   "explanation": "PDF 只列出正确选项，未列出干扰项。"
+   "explanation": "常见计算机系统漏洞包括：Social engineering（社会工程）、Physical access to systems（物理访问系统）、Application vulnerabilities（应用/应用软件漏洞）、Broken cryptographic primitives（失效的密码学原语）。四项都正确。"
   },
   {
    "id": "T09Q02",
    "type": "multiple",
-   "question": "[Topic 9 · Q2] Which of the following are in OWASP Top 10 most critical Web Application security risks?",
+   "question": "[Topic 9 · Q2] Which of the following are in OWASP Top 10 most critical Web Application security risks (select all that apply)?",
    "options": [
     "Injection",
     "Sensitive data leak",
@@ -708,24 +761,26 @@
    "answer": [
     "Injection",
     "Sensitive data leak"
-   ]
+   ],
+   "explanation": "OWASP Top 10 中最关键 Web 应用安全风险包括 Injection（注入）与 Sensitive data leak/exposure（敏感数据泄露）。Security breach 是泛称，Inadequate hardware 不是 OWASP Top 10 条目。"
   },
   {
    "id": "T09Q03",
    "type": "single",
-   "question": "[Topic 9 · Q3] SQL injection is used for:",
+   "question": "[Topic 9 · Q3] What is SQL injection used for?",
    "options": [
     "Steal database content",
     "Access network traffic",
     "Control application code",
     "Steal data from the browser"
    ],
-   "answer": "Steal database content"
+   "answer": "Steal database content",
+   "explanation": "SQL injection（SQL 注入）用于窃取（steal）或篡改数据库内容。它不涉及访问网络流量、控制应用代码（XSS/代码注入）或从浏览器窃取数据。"
   },
   {
    "id": "T09Q04",
    "type": "multiple",
-   "question": "[Topic 9 · Q4] The goals of XSS:",
+   "question": "[Topic 9 · Q4] What are the goals of XSS (select all that apply)?",
    "options": [
     "Store malicious code in the client",
     "Store malicious code in the server",
@@ -736,48 +791,52 @@
     "Store malicious code in the client",
     "Store malicious code in the server",
     "Run malicious code on the client"
-   ]
+   ],
+   "explanation": "XSS（Cross-Site Scripting，跨站脚本）的目标：把恶意代码存储到客户端或服务器（stored XSS 将脚本存入服务端数据库，或存到客户端），并最终在客户端（受害者浏览器）执行。恶意代码不会在服务端执行（服务端只是存储和返回它）。"
   },
   {
    "id": "T09Q05",
    "type": "single",
-   "question": "[Topic 9 · Q5] A defence against XSS is:",
+   "question": "[Topic 9 · Q5] What is a defence against XSS?",
    "options": [
     "Context-sensitive output encoding",
     "Cipher-sensitive output encoding",
     "Context-sensitive output encryption",
     "Context-secure input encoding"
    ],
-   "answer": "Context-sensitive output encoding"
+   "answer": "Context-sensitive output encoding",
+   "explanation": "防御 XSS 的关键是 Context-sensitive output encoding（上下文敏感的输出编码）：按输出位置（HTML 正文/属性、JS、URL 等）对用户数据正确转义。不存在“cipher-sensitive output encoding/encryption”“context-secure input encoding”这些标准术语。"
   },
   {
    "id": "T09Q06",
    "type": "single",
-   "question": "[Topic 9 · Q6] The location where cross-site request forgery (CSRF) starts:",
+   "question": "[Topic 9 · Q6] Where does cross-site request forgery (CSRF) start?",
    "options": [
     "In the victim's browser",
     "In the web server",
     "In the attacker's browser",
     "In a third-party server"
    ],
-   "answer": "In the victim's browser"
+   "answer": "In the victim's browser",
+   "explanation": "CSRF（Cross-Site Request Forgery，跨站请求伪造）从 victim's browser（受害者浏览器）发起：受害者在已登录目标站的情况下访问攻击者页面，浏览器自动带上目标站 cookie 发出伪造请求。不是从服务器、攻击者浏览器或第三方服务器发起。"
   },
   {
    "id": "T09Q07",
    "type": "single",
-   "question": "[Topic 9 · Q7] How to protect against active data upload attacks:",
+   "question": "[Topic 9 · Q7] How do you protect against active data upload attacks?",
    "options": [
     "Create unpredictable file names",
     "Delete all user uploads",
     "Prevent any user uploads",
     "Check user uploads for viruses"
    ],
-   "answer": "Create unpredictable file names"
+   "answer": "Create unpredictable file names",
+   "explanation": "防御主动数据上传/任意文件上传攻击的有效做法是 Create unpredictable file names（生成不可预测的文件名，防止猜测/覆盖/直接访问），并配合类型校验、禁止执行等。“删除全部上传”“禁止一切上传”不现实，“只查病毒”不足以防攻击。"
   },
   {
    "id": "T09Q08",
    "type": "multiple",
-   "question": "[Topic 9 · Q8] Denial of Service (DoS) attacks:",
+   "question": "[Topic 9 · Q8] Which of these are denial of service (DoS) attacks (select all that apply)?",
    "options": [
     "Break the service",
     "Starve the service",
@@ -787,7 +846,8 @@
    "answer": [
     "Break the service",
     "Starve the service"
-   ]
+   ],
+   "explanation": "DoS（Denial of Service，拒绝服务）攻击分两类：Break the service（破坏服务，如使其崩溃/不可用）与 Starve the service（耗尽资源/让合法请求得不到服务）。“Block the service”不是课件分类，“Open the service”相反。"
   },
   {
    "id": "T09Q09",
@@ -799,24 +859,26 @@
     "The protocol is vulnerable to active data upload attacks.",
     "The protocol is vulnerable to injection attacks."
    ],
-   "answer": "The protocol is vulnerable to DoS attacks."
+   "answer": "The protocol is vulnerable to DoS attacks.",
+   "explanation": "协议缺点在于 counter（计数器）同步窗口只有 c+1、c+2、c+3：若攻击者连续阻断/丢弃手机发出的认证消息，手机端会继续递增 counter 而设备端不变，几次之后手机的 sha256(k,c+4) 就落在窗口之外，设备永久拒绝合法手机——这就是拒绝服务（DoS）。因此协议 vulnerable to DoS attacks，不是 secure，也不涉及文件上传或注入。"
   },
   {
    "id": "T09Q10",
    "type": "single",
-   "question": "[Topic 9 · Q10] The measure that developers or users could take to mitigate CSRF attacks:",
+   "question": "[Topic 9 · Q10] Which of the following measures could developers or users take to mitigate CSRF attacks?",
    "options": [
     "Use unpredictable tokens in the URL.",
     "Use strong passwords.",
     "Use a secure encoding library.",
     "Use whitelists."
    ],
-   "answer": "Use unpredictable tokens in the URL."
+   "answer": "Use unpredictable tokens in the URL.",
+   "explanation": "防御 CSRF 的关键是 Use unpredictable tokens in the URL（在 URL/表单中放不可预测的 CSRF token，服务器校验）；强密码防口令破解、安全编码库防 XSS、白名单用于输入校验，都不能直接防 CSRF。"
   },
   {
    "id": "T09Q11",
    "type": "multiple",
-   "question": "[Topic 9 · Q11] Measures that are defences against client or server-side XSS attacks:",
+   "question": "[Topic 9 · Q11] Which of the following measures are defences against client or server-side XSS attacks (select all that apply)?",
    "options": [
     "Use a secure encoding library.",
     "Validate inputs.",
@@ -826,12 +888,13 @@
    "answer": [
     "Use a secure encoding library.",
     "Validate inputs."
-   ]
+   ],
+   "explanation": "防御 XSS 的措施：Use a secure encoding library（使用安全编码库，按上下文转义）和 Validate inputs（输入校验/白名单）。2FA（双因素认证）防账号接管但不阻止脚本执行；把敏感会话放独立浏览器是隔离会话的措施，不是 XSS 的通用编码/输入防线。"
   },
   {
    "id": "T10Q01",
    "type": "multiple",
-   "question": "[Topic 10 · Q1] Candidates of one-way functions:",
+   "question": "[Topic 10 · Q1] What are candidates of one-way functions (select all that apply)?",
    "options": [
     "Pre-image resistant hash functions",
     "Multiplication of two large prime numbers",
@@ -842,7 +905,8 @@
     "Pre-image resistant hash functions",
     "Multiplication of two large prime numbers",
     "Discrete exponentiation"
-   ]
+   ],
+   "explanation": "单向函数（one-way function）候选：Pre-image resistant hash functions（原像抗性哈希函数）、Multiplication of two large prime numbers（大素数相乘，正向易、分解难，RSA 基础）、Discrete exponentiation（离散指数/模幂，正向易、离散对数难）。Multiplication of two large modular numbers（大模数相乘）可用逆元快速求逆，不是单向函数。"
   },
   {
    "id": "T10Q02",
@@ -854,7 +918,8 @@
     "g is a group and G a generator of g",
     "G and g are both groups",
     "G and g are both generators"
-   ]
+   ],
+   "explanation": "在 Diffie-Hellman 密钥交换中，G 是一个群（group），g 是 G 的生成元（generator，g 的幂可生成 G 中元素）。两者不是都叫群或都叫生成元。"
   },
   {
    "id": "T10Q03",
@@ -866,7 +931,8 @@
     "g",
     "$g^a$",
     "$g^{ab}$"
-   ]
+   ],
+   "explanation": "DH 公开 G、g、g^a、g^b（a、b 为双方私钥），Eve 无法由公开值求出共享密钥 $g^{ab}$；G、g、$g^a$ 都是公开信息，所以 Eve 不知道的是 $g^{ab}$。"
   },
   {
    "id": "T10Q04",
@@ -878,7 +944,8 @@
     "Decryption",
     "Neither encryption nor decryption",
     "Both encryption and decryption"
-   ]
+   ],
+   "explanation": "公钥密码学中，sender's public key（发送方公钥）既不用于加密也不用于解密：加密用接收方公钥，解密用接收方私钥；发送方公钥用于验证签名。因此选 Neither encryption nor decryption。"
   },
   {
    "id": "T10Q05",
@@ -890,12 +957,13 @@
     "Decryption",
     "Neither encryption nor decryption",
     "Both encryption and decryption"
-   ]
+   ],
+   "explanation": "sender's private key（发送方私钥）用于生成数字签名，不用于加密或解密（解密用接收方私钥，加密用接收方公钥）。因此也是 Neither encryption nor decryption。"
   },
   {
    "id": "T10Q06",
    "type": "fill",
-   "question": "[Topic 10 · Q6] A function that is easy to compute in one direction and hard to compute in the opposite direction, but that becomes easy to compute in the opposite direction with a piece of special information is called: ____",
+   "question": "[Topic 10 · Q6] A function that is easy to compute in one direction and hard to compute in the opposite direction, but that becomes easy to compute in the opposite direction with a piece of special information is called a ____.",
    "answer": [
     "A trapdoor/trap door function",
     "A trapdoor function",
@@ -903,12 +971,13 @@
     "trap door function",
     "trapdoor",
     "trap door"
-   ]
+   ],
+   "explanation": "trapdoor function / trap door function（陷门函数/陷阱门函数）：正向容易计算，没有陷门信息时反向困难，但持有特殊信息（陷门）时反向容易。"
   },
   {
    "id": "T10Q07",
    "type": "multiple",
-   "question": "[Topic 10 · Q7] Cryptosystems that are believed to be CPA-secure:",
+   "question": "[Topic 10 · Q7] Which of the following cryptosystems are believed to be CPA-secure (select all that apply)?",
    "options": [
     "RSA Encryption Standard Version 1.5",
     "PKCS#1",
@@ -919,24 +988,25 @@
     "RSA Encryption Standard Version 1.5",
     "PKCS#1"
    ],
-   "explanation": "按 PDF 的答案标注：RSA Encryption Standard Version 1.5 与 PKCS#1 为正确项；OAEP 在该题被标为错误项。"
+   "explanation": "按本课程测验的官方判定：带填充的 RSA Encryption Standard Version 1.5 与 PKCS#1 被认为 CPA-secure；Textbook RSA（教科书 RSA，确定性）不是，官方同时把 OAEP 列为不选。注意：现代密码学通常认为 OAEP 可达到 IND-CCA2 安全，这里请以课件/测验口径为准（考试选官方两项）。"
   },
   {
    "id": "T10Q08",
    "type": "single",
-   "question": "[Topic 10 · Q8] The combination of public-key and symmetric-key encryption is called:",
+   "question": "[Topic 10 · Q8] What is the combination of public-key and symmetric-key encryption called?",
    "options": [
     "Hybrid encryption",
     "Advanced encryption",
     "Combined encryption",
     "Hyper encryption"
    ],
-   "answer": "Hybrid encryption"
+   "answer": "Hybrid encryption",
+   "explanation": "Hybrid encryption（混合加密）= 公钥加密与对称加密结合：用公钥加密对称会话密钥，再用对称密钥高效加密数据。Advanced/Combined/Hyper encryption 都是干扰词。"
   },
   {
    "id": "T10Q09",
    "type": "multiple",
-   "question": "[Topic 10 · Q9] How do ElGamal and RSA compare?",
+   "question": "[Topic 10 · Q9] How do ElGamal and RSA compare (select all that apply)?",
    "options": [
     "They have similar security for equivalent key lengths",
     "ElGamal is slightly less efficient",
@@ -946,12 +1016,13 @@
    "answer": [
     "They have similar security for equivalent key lengths",
     "ElGamal is slightly less efficient"
-   ]
+   ],
+   "explanation": "ElGamal 与 RSA 比较：在相当密钥长度下安全性相近；ElGamal 略低效（密文更长、计算更多）；RSA 并非更高效；ElGamal 可以推广到其他群（如椭圆曲线群），所以“can not be generalised”错误。"
   },
   {
    "id": "T10Q10",
    "type": "single",
-   "question": "[Topic 10 · Q10] The ciphertext c is the result of an RSA encryption of one of two distinct 512-bit messages. The adversary knows the 1024-bit public key and the two messages. The adversary does not know the private key. Can the adversary efficiently find out which of the two messages the plaintext is?",
+   "question": "[Topic 10 · Q10] The ciphertext c is the result of an RSA encryption of one of two distinct 512-bit messages. The adversary knows the 1024-bit public key and the two messages and does not know the private key. Can the adversary efficiently find out which of the two messages the plaintext is?",
    "options": [
     "Yes, if the encryption is done without padding (textbook RSA), but not if it is done with OAEP padding.",
     "Yes, if the encryption is done with OAEP padding, but not if it is done with Textbook RSA.",
@@ -959,12 +1030,13 @@
     "No, neither for OAEP padding nor Textbook RSA.",
     "It depends on the two messages."
    ],
-   "answer": "Yes, if the encryption is done without padding (textbook RSA), but not if it is done with OAEP padding."
+   "answer": "Yes, if the encryption is done without padding (textbook RSA), but not if it is done with OAEP padding.",
+   "explanation": "Textbook RSA（无填充）是确定性加密：敌手用公钥分别加密两条候选消息，与密文比对即可判断来源，所以能高效区分；OAEP 使用随机化填充，同一消息两次加密结果不同，无法靠重新加密比对，因而不能。选“不带填充时能、带 OAEP 填充时不能”。"
   },
   {
    "id": "T10Q11",
    "type": "multiple",
-   "question": "[Topic 10 · Q11] Why are RSA moduli the product of exactly two primes?",
+   "question": "[Topic 10 · Q11] Why are RSA moduli the product of exactly two primes (select all that apply)?",
    "options": [
     "RSA is insecure if the modulus is a single prime.",
     "RSA's security is broken if the modulus can be factored.",
@@ -977,7 +1049,8 @@
     "RSA is insecure if the modulus is a single prime.",
     "RSA's security is broken if the modulus can be factored.",
     "It is easier to factor an n-bit modulus which is the product of three primes than a n-bit modulus which is the product of only two similarly sized primes."
-   ]
+   ],
+   "explanation": "RSA 模数取两个素数乘积的原因：若模数只有一个素数则 RSA 不安全；若模数能被分解则 RSA 被破；三个素数乘积的 n-bit 模数反而比两个同规模素数的 n-bit 模数更容易分解（同等比特数下安全性更低）。因此应选前三条；“更多素数更安全”“生成安全素数太贵”“安全素数太少”不是正确理由。"
   },
   {
    "id": "T11Q01",
@@ -989,7 +1062,8 @@
     "Integrity",
     "Availability",
     "All of these"
-   ]
+   ],
+   "explanation": "数字签名用于保证 Integrity（完整性）与来源真实性/不可否认性，不提供 Confidentiality（机密性）或 Availability（可用性），因此对应 CIA 中的 Integrity。"
   },
   {
    "id": "T11Q02",
@@ -1001,7 +1075,8 @@
     "The sender's public key",
     "The receiver's private key",
     "The receiver's public key"
-   ]
+   ],
+   "explanation": "在公钥密码学中，数字签名用 sender's private key（发送方私钥）生成，任何人都可用发送方公钥验证。"
   },
   {
    "id": "T11Q03",
@@ -1013,19 +1088,21 @@
     "The sender's public key",
     "The receiver's private key",
     "The receiver's public key"
-   ]
+   ],
+   "explanation": "验证数字签名使用 sender's public key（发送方公钥）；私钥不公开，不能用于验证。"
   },
   {
    "id": "T11Q04",
    "type": "single",
-   "question": "[Topic 11 · Q4] What is the property of digital signature schemes?",
+   "question": "[Topic 11 · Q4] What is a property of digital signature schemes?",
    "options": [
     "They are publicly verifiable",
     "They are non-transferable",
     "They provide repudiation",
     "All of the above"
    ],
-   "answer": "They are publicly verifiable"
+   "answer": "They are publicly verifiable",
+   "explanation": "公钥数字签名的性质是 publicly verifiable（公开可验证，任何人有公钥即可验证）。签名可向第三方出示证明（是 transferable 可转移的，选项说 non-transferable 错），且提供 non-repudiation（不可否认性，选项说 provide repudiation 错）。"
   },
   {
    "id": "T11Q05",
@@ -1037,7 +1114,8 @@
     "No",
     "In theory, yes",
     "We don't know"
-   ]
+   ],
+   "explanation": "Textbook RSA（教科书 RSA，无哈希/无填充）签名可被破：其乘法同态性质允许由已有签名构造新消息的签名等存在性伪造；需要 Hash-and-Sign/PSS 等填充。答案是 Yes。"
   },
   {
    "id": "T11Q06",
@@ -1048,12 +1126,13 @@
     "Hash and Sign",
     "Hash-and-Sign",
     "Hash-and-sign"
-   ]
+   ],
+   "explanation": "Hash and Sign（哈希后签名）：先对长消息做哈希得到定长短摘要，再对摘要签名，是签名长消息的标准构造。"
   },
   {
    "id": "T11Q07",
    "type": "multiple",
-   "question": "[Topic 11 · Q7] Alice and Bob trust each other. They know each other's public keys and share a secret key, known only to them. Which of the following mechanisms is sufficient (on their own) for Alice to know that a document received by email from Bob is authentic (Bob indeed sent it) and that the document was not modified?",
+   "question": "[Topic 11 · Q7] Alice and Bob trust each other. They know each other's public keys and share a secret key known only to them. Which of the following mechanisms are sufficient (on their own) for Alice to know that a document received by email from Bob is authentic (Bob indeed sent it) and that the document was not modified (select all that apply)?",
    "options": [
     "Bob signs the document with his private key. He sends the document and the signature in the email.",
     "Bob hashes the document and encrypts the hash with a block cipher using their shared key. He sends the document and the encrypted hash.",
@@ -1067,7 +1146,8 @@
    "answer": [
     "Bob signs the document with his private key. He sends the document and the signature in the email.",
     "Bob hashes the document and encrypts the hash with a block cipher using their shared key. He sends the document and the encrypted hash."
-   ]
+   ],
+   "explanation": "Alice 要确认文档来自 Bob 且未被修改，并且两人已互知公钥、共享一个密钥。可行的是：Bob 用自己私钥对文档签名（公钥可验证来源与完整性）；以及 Bob 先哈希文档再用共享密钥做 MAC/分组密码 MAC（共享密钥只有两人知道，既认证来源又检完整性）。用 Alice 私钥签名、用公钥加密给自己、仅加密不认证、附带明文哈希都不能同时证明来源与完整性。"
   },
   {
    "id": "T12Q01",
@@ -1079,12 +1159,13 @@
     "With the RSA Cryptosystem",
     "With a public key authority"
    ],
-   "answer": "With public key infrastructures"
+   "answer": "With public key infrastructures",
+   "explanation": "公钥的真实性（authenticity of public keys）由 PKI（Public Key Infrastructure，公钥基础设施）保证：CA（Certificate Authority，证书机构）签发证书，把身份与公钥绑定，验证者沿证书链信任根。MAC（消息认证码，对称机制）不能给公钥做公开认证；RSA 只是算法；Public Key Authority 是需要在线查询公钥的旧式模型，不是本题所指的证书式信任体系。"
   },
   {
    "id": "T12Q02",
    "type": "multiple",
-   "question": "[Topic 12 · Q2] A Public Key Infrastructure is a set of policies and procedures to manage digital certificates. What does the management involve?",
+   "question": "[Topic 12 · Q2] A Public Key Infrastructure is a set of policies and procedures to manage digital certificates. What does the management involve (select all that apply)?",
    "options": [
     "Create",
     "Distribute",
@@ -1101,24 +1182,26 @@
     "Distribute",
     "Store",
     "Revoke"
-   ]
+   ],
+   "explanation": "PKI 管理数字证书的环节包括 Create（创建/签发）、Distribute（分发）、Store（存储）、Revoke（撤销）。Sign/Encrypt/Decrypt/Hash/Verify 是密码运算或校验操作，不是本题所列的证书管理环节。"
   },
   {
    "id": "T12Q03",
    "type": "single",
-   "question": "[Topic 12 · Q3] The binding of an identity and purpose to a public key is called:",
+   "question": "[Topic 12 · Q3] What do we call the binding of an identity and purpose to a public key?",
    "options": [
     "Digital certificate",
     "Digital signature",
     "Certification Authority",
     "Public key infrastructure"
    ],
-   "answer": "Digital certificate"
+   "answer": "Digital certificate",
+   "explanation": "把身份与用途（identity and purpose）绑定到公钥上的是 Digital certificate（数字证书）。数字签名是签名结果；CA 是签发机构；PKI 是整套基础设施。"
   },
   {
    "id": "T12Q04",
    "type": "multiple",
-   "question": "[Topic 12 · Q4] How can PKIs be implemented?",
+   "question": "[Topic 12 · Q4] How can PKIs be implemented (select all that apply)?",
    "options": [
     "With central authority",
     "With blockchain",
@@ -1128,12 +1211,13 @@
    "answer": [
     "With central authority",
     "With blockchain"
-   ]
+   ],
+   "explanation": "PKI 的实现方式分为中心化 CA（central authority）与区块链式 PKI（blockchain）等；专用硬件（special-purpose hardware）不是 PKI 的分类；对称密钥密码学无法提供公钥信任。"
   },
   {
    "id": "T13Q01",
    "type": "multiple",
-   "question": "[Topic 13 · Q1] What is a security protocol?",
+   "question": "[Topic 13 · Q1] What is a security protocol (select all that apply)?",
    "options": [
     "Distributed algorithms to enable communication in distributed systems",
     "Cryptographic mechanisms to enable secure communication in distributed systems",
@@ -1143,12 +1227,13 @@
    "answer": [
     "Distributed algorithms to enable communication in distributed systems",
     "Cryptographic mechanisms to enable secure communication in distributed systems"
-   ]
+   ],
+   "explanation": "security protocol（安全协议）是使分布式系统安全通信的 distributed algorithms（分布式算法）+ cryptographic mechanisms（密码学机制）。只靠数字签名不完整；只保护单台计算机不是分布式协议。"
   },
   {
    "id": "T13Q02",
    "type": "multiple",
-   "question": "[Topic 13 · Q2] What are the security goals for a key establishment protocol?",
+   "question": "[Topic 13 · Q2] What are the security goals for a key establishment protocol (select all that apply)?",
    "options": [
     "Freshness",
     "Secrecy",
@@ -1159,12 +1244,13 @@
     "Freshness",
     "Secrecy",
     "Agreement"
-   ]
+   ],
+   "explanation": "密钥建立协议（key establishment protocol）的安全目标：Freshness（新鲜性，防重放、保证密钥新）、Secrecy（保密性，密钥不泄露）、Agreement（一致性，双方对密钥一致）。Availability（可用性）不是其安全目标。"
   },
   {
    "id": "T13Q03",
    "type": "multiple",
-   "question": "[Topic 13 · Q3] What does it mean for agents to be honest in a security protocol?",
+   "question": "[Topic 13 · Q3] What does it mean for agents to be honest in a security protocol (select all that apply)?",
    "options": [
     "They do not deviate from the protocol specification",
     "Their cryptographic keys have not been compromised",
@@ -1174,7 +1260,8 @@
    "answer": [
     "They do not deviate from the protocol specification",
     "Their cryptographic keys have not been compromised"
-   ]
+   ],
+   "explanation": "协议中 agents 诚实（honest）意味着：They do not deviate from the protocol specification（遵守协议规范）且 Their cryptographic keys have not been compromised（密钥未被攻破）。知道对方公钥、有共同目标都不是“诚实”的定义。"
   },
   {
    "id": "T13Q04",
@@ -1186,7 +1273,8 @@
     "A number nobody else knows",
     "A number both parties agree on",
     "A one-time random number"
-   ]
+   ],
+   "explanation": "nonce = number used once，一次性随机数（a one-time random number），用于挑战-响应、防重放。它不是任意随机数、不必保密、也不是双方事先约定的数。"
   },
   {
    "id": "T13Q05",
@@ -1198,12 +1286,13 @@
     "A pseudo-random attack",
     "A man-in-the-middle attack",
     "A no-message attack"
-   ]
+   ],
+   "explanation": "Dolev-Yao（主动）敌手可实施 man-in-the-middle attack（中间人攻击）：截获、篡改、重放消息。brute force、pseudo-random attack、no-message attack 都不是该模型的攻击类型。"
   },
   {
    "id": "T13Q06",
    "type": "multiple",
-   "question": "[Topic 13 · Q6] What security goals are NOT satisfied by the Diffie-Hellman Key Exchange protocol?",
+   "question": "[Topic 13 · Q6] What security goals are NOT satisfied by the Diffie-Hellman Key Exchange protocol (select all that apply)?",
    "options": [
     "Secrecy",
     "Agreement",
@@ -1213,12 +1302,13 @@
    "answer": [
     "Secrecy",
     "Agreement"
-   ]
+   ],
+   "explanation": "Diffie-Hellman 没有认证，主动中间人可各自与双方建密钥，因此不满足 Secrecy（主动攻击下的密钥保密性）与 Agreement（双方对同一密钥达成一致）。Freshness（新鲜性）和 Efficiency（效率）不是题目所问的未满足安全目标。"
   },
   {
    "id": "T13Q07",
    "type": "multiple",
-   "question": "[Topic 13 · Q7] Which of the following capabilities must a network adversary use in order to launch a standard man-in-the-middle attack on a security protocol?",
+   "question": "[Topic 13 · Q7] Which of the following capabilities must a network adversary use in order to launch a standard man-in-the-middle attack on a security protocol (select all that apply)?",
    "options": [
     "Inserting messages",
     "Blocking messages",
@@ -1233,7 +1323,8 @@
    "answer": [
     "Inserting messages",
     "Blocking messages"
-   ]
+   ],
+   "explanation": "标准中间人攻击（MITM）所需网络敌手能力是 Inserting messages（插入消息）与 Blocking messages（阻断消息）。仅有 Eavesdropping（窃听）是被动攻击；控制调度、攻破长期/短期密钥、带外信道、侧信道、暴力分析等是更强能力，不是标准 MITM 的必需项。"
   },
   {
    "id": "T14Q01",
@@ -1245,7 +1336,8 @@
     "Secure System Layer",
     "Secure System Logarithm"
    ],
-   "answer": "Secure Socket Layer"
+   "answer": "Secure Socket Layer",
+   "explanation": "SSL 全称 Secure Socket Layer（安全套接字层），是 Netscape 早期提出的安全协议，后由 TLS 接替。"
   },
   {
    "id": "T14Q02",
@@ -1257,12 +1349,13 @@
     "Transport Logarithm Security",
     "Transport Layer Socket"
    ],
-   "answer": "Transport Layer Security"
+   "answer": "Transport Layer Security",
+   "explanation": "TLS 全称 Transport Layer Security（传输层安全），是 SSL 的后继标准。"
   },
   {
    "id": "T14Q03",
    "type": "multiple",
-   "question": "[Topic 14 · Q3] Known attacks on SSL/TLS:",
+   "question": "[Topic 14 · Q3] What are known attacks on SSL/TLS (select all that apply)?",
    "options": [
     "Downgrading attacks on cipher negotiation",
     "Attacks on padding, encryption, MACs",
@@ -1273,12 +1366,13 @@
     "Downgrading attacks on cipher negotiation",
     "Attacks on padding, encryption, MACs",
     "Exploit users"
-   ]
+   ],
+   "explanation": "SSL/TLS 的已知攻击类别：cipher negotiation 的 downgrading attacks（降级攻击）、对 padding/encryption/MAC 的攻击、exploit users（利用用户，如钓鱼/社会工程）；“exploit errors in the standard definition”不是课件列出的攻击类型。"
   },
   {
    "id": "T14Q04",
    "type": "multiple",
-   "question": "[Topic 14 · Q4] Which of the following protective measures are necessary for a web server's TLS public key?",
+   "question": "[Topic 14 · Q4] Which of the following protective measures are necessary for a web server's TLS public key (select all that apply)?",
    "options": [
     "The availability of the webserver's public key must be guaranteed.",
     "The authenticity of the webserver's public key must be guaranteed.",
@@ -1289,7 +1383,8 @@
     "The availability of the webserver's public key must be guaranteed.",
     "The authenticity of the webserver's public key must be guaranteed.",
     "The integrity of the webserver's public key must be protected."
-   ]
+   ],
+   "explanation": "对服务器 TLS 公钥的保护要求：availability（可用性——公钥要能被获取）、authenticity（真实性——确实是该服务器）、integrity（完整性——不被篡改）。公钥不需要保密（confidentiality 错，公钥本来就是公开的）。"
   },
   {
    "id": "T14Q05",
@@ -1304,7 +1399,8 @@
     "The session is now vulnerable to replay attacks.",
     "The confidentiality of the webserver's public key must be protected."
    ],
-   "answer": "Yes. This session is not affected by the breach."
+   "answer": "Yes. This session is not affected by the breach.",
+   "explanation": "题设中当前在线银行会话的证书链指向另一家无关的可信 CA 的根证书，而不是被攻破的 TRUST-US，所以本次会话所用证书不是 TRUST-US 签发，当前会话不受该失陷影响。答案是“Yes, this session is not affected by the breach”。（失陷影响的是信任 TRUST-US 的其他站点/未来连接。）"
   },
   {
    "id": "T15Q01",
@@ -1316,7 +1412,8 @@
     "Stop people from clicking on links and opening attachments",
     "Stop people from following attacker's instructions"
    ],
-   "answer": "Use multi-factor authentication"
+   "answer": "Use multi-factor authentication",
+   "explanation": "防范 phishing（钓鱼）最有效的个人措施是 Use multi-factor authentication（多因素认证/MFA）：即使口令被骗走，攻击者仍缺少第二因素。阻止创建仿冒站点/恶意软件、阻止用户点击链接或听从指示是组织层面难以完全做到的措施，不是对个人最直接的防线。"
   },
   {
    "id": "T16Q01",
@@ -1331,12 +1428,13 @@
     "Steganography",
     "None of these. Double spending cannot be prevented in Chaum's online eCash system."
    ],
-   "answer": "The payee immediately verifies with the bank that the coin has not been spent."
+   "answer": "The payee immediately verifies with the bank that the coin has not been spent.",
+   "explanation": "Chaum 的 online eCash（在线电子现金）防双花（double spending）的机制：payee（收款方）立即向 bank（银行）在线验证这枚 coin 未被花费；银行维护已花硬币数据库。distributed ledger/blockchain 是 Bitcoin 等去中心化方案，不是 Chaum 在线 eCash；揭示身份协议是 offline eCash 的双花检测；blind signatures（盲签名）用于匿名而非防双花；steganography（隐写术）无关。"
   },
   {
    "id": "T16Q02",
    "type": "multiple",
-   "question": "[Topic 16 · Q2] Properties of Chaum's online eCash:",
+   "question": "[Topic 16 · Q2] What are the properties of Chaum's online eCash (select all that apply)?",
    "options": [
     "Anonymous",
     "Unforgeable",
@@ -1352,12 +1450,12 @@
     "Centralized",
     "Non-divisible"
    ],
-   "explanation": "PDF 中该题编号也写作 1（与上一题重复），这里按出现顺序记为 Q2。"
+   "explanation": "Chaum online eCash 的性质：Anonymous（匿名，盲签名使银行看不到购买内容）、Unforgeable（不可伪造）、Centralized（中心化，依赖银行）、Non-divisible（不可分割，固定面额）。它不可 Transferable（转让给他人）、对银行不可 Traceable（不追踪用户），也不是 Distributed（分布式）。"
   },
   {
    "id": "T17Q01",
    "type": "multiple",
-   "question": "[Topic 17 · Q1] Bob owns 1 Bitcoin and would like to pay Alice 0.1 Bitcoin in a simple P2PKH transaction. Alice had never owned any Bitcoin before. How is this done?",
+   "question": "[Topic 17 · Q1] Bob owns 1 Bitcoin and would like to pay Alice 0.1 Bitcoin in a simple P2PKH transaction. Alice has never owned any Bitcoin before. How is this done (select all that apply)?",
    "options": [
     "Alice generates a Bitcoin address to receive the Bitcoins from Bob.",
     "The address is an encoded double-hash of a public key.",
@@ -1370,12 +1468,13 @@
    "answer": [
     "Alice generates a Bitcoin address to receive the Bitcoins from Bob.",
     "The address is an encoded double-hash of a public key."
-   ]
+   ],
+   "explanation": "收款人 Alice 需自己生成 Bitcoin address（比特币地址）给 Bob 付款；地址是她的公钥先做 SHA-256 再做 RIPEMD-160 的双哈希（double-hash），再经 Base58Check 编码。不是 Bob 生成，不是网络生成，也不是随机 nonce 或私钥的哈希。"
   },
   {
    "id": "T17Q02",
    "type": "multiple",
-   "question": "[Topic 17 · Q2] Bob would like to pay Alice 0.1 Bitcoin in a simple P2PKH transaction. Is it safe to transmit the address that the Bitcoin is to be paid to by email?",
+   "question": "[Topic 17 · Q2] Bob would like to pay Alice 0.1 Bitcoin in a simple P2PKH transaction. Is it safe to transmit the address that the Bitcoin is to be paid to by email (select all that apply)?",
    "options": [
     "It is not safe, an attacker could perform a man-in-the-middle attack.",
     "The email must be encrypted.",
@@ -1387,12 +1486,13 @@
    "answer": [
     "It is not safe, an attacker could perform a man-in-the-middle attack.",
     "The email must be encrypted."
-   ]
+   ],
+   "explanation": "通过邮件明文发送收款地址不安全：存在 man-in-the-middle（中间人）攻击，攻击者可把地址替换成自己的地址；因此邮件必须加密（并最好认证）。仅被窃听看到地址并不能偷钱（没有私钥无法花费）；replay attack（重放）也不适用于“发地址”。"
   },
   {
    "id": "T17Q03",
    "type": "multiple",
-   "question": "[Topic 17 · Q3] Which of the following fields occur in a Bitcoin blockchain header?",
+   "question": "[Topic 17 · Q3] Which of the following fields occur in a Bitcoin blockchain header (select all that apply)?",
    "options": [
     "Proof of work hash of previous block header",
     "Merkle root hash",
@@ -1411,12 +1511,13 @@
     "Timestamp",
     "Difficulty/target value",
     "Nonce"
-   ]
+   ],
+   "explanation": "Bitcoin 区块头（blockchain header，80 字节）包含：前一区块头的 PoW 哈希、Merkle root hash（交易默克尔根）、Timestamp（时间戳）、Difficulty/target value（难度目标）、Nonce（随机数）。不包含本块哈希（由头计算得出）、钱包地址、数字签名、交易计数或交易列表（交易在区块体的 Merkle 树中）。"
   },
   {
    "id": "T17Q04",
    "type": "multiple",
-   "question": "[Topic 17 · Q4] Bob has received 10 Satoshi from Alice in a standard P2PKH transaction with transaction hash TXA and UTXO index number INDA. Bob then spends the 10 Satoshi by paying Carl in a P2PKH transaction (without transaction fees) with transaction hash TXB and index number INDB. What are the contents of Output fields in the transaction data for Bob's payment to Carl in terms of Alice, Bob and Carl's public and private keys, their hashes, Satoshi, transaction hashes, indexes, and signatures, whichever are relevant to this field?",
+   "question": "[Topic 17 · Q4] Bob has received 10 Satoshi from Alice in a standard P2PKH transaction with transaction hash TXA and UTXO index number INDA. Bob then spends the 10 Satoshi by paying Carl in a P2PKH transaction (without transaction fees) with transaction hash TXB and index number INDB. What are the contents of the Output fields in the transaction data for Bob's payment to Carl, in terms of Alice's, Bob's and Carl's public and private keys, their hashes, Satoshis, transaction hashes, indexes, and signatures, whichever are relevant to this field (select all that apply)?",
    "options": [
     "10 Satoshi transaction value",
     "public key script containing the hash of Carl's public key",
@@ -1429,12 +1530,13 @@
    "answer": [
     "10 Satoshi transaction value",
     "public key script containing the hash of Carl's public key"
-   ]
+   ],
+   "explanation": "Bob 无手续费地把 10 satoshi 全部付给 Carl，因此输出（output）为：10 satoshi transaction value（金额）和包含 Carl 公钥哈希的 public key script（P2PKH 锁定脚本）。没有找零（故没有 9 satoshi/手续费输出）；不需要 Bob/Alice 公钥的 output；signature script 是 input（解锁脚本）而非 output。"
   },
   {
    "id": "T17Q05",
    "type": "multiple",
-   "question": "[Topic 17 · Q5] A number of Byzantine Generals have encircled a city. They send messengers to each other in order to decide whether to attack the city. All messengers arrive safely and truthfully report their generals' messages. However, some generals are traitors and spread misinformation. Can the honest generals reach a consensus on whether to attack the city under these circumstances?",
+   "question": "[Topic 17 · Q5] A number of Byzantine Generals have encircled a city. They send messengers to each other in order to decide whether to attack the city. All messengers arrive safely and truthfully report their generals' messages. However, some generals are traitors and spread misinformation. Can the honest generals reach a consensus on whether to attack the city under these circumstances (select all that apply)?",
    "options": [
     "If one third or more generals are traitors, the honest generals cannot reach a consensus.",
     "If there are 4 generals and at most one is a traitor, the honest generals can reach a consensus.",
@@ -1444,12 +1546,13 @@
    "answer": [
     "If one third or more generals are traitors, the honest generals cannot reach a consensus.",
     "If there are 4 generals and at most one is a traitor, the honest generals can reach a consensus."
-   ]
+   ],
+   "explanation": "Byzantine Generals（拜占庭将军问题，口头消息）结论：n 个将军中叛徒数 m 满足 n ≥ 3m+1 才能达成一致。因此叛徒≥1/3 时诚实方无法达成共识；4 个将军至多 1 个叛徒时可以达成共识。“只要有一个叛徒就不行”错；“≥1/3 诚实就可以”错（需诚实超过 2/3）。"
   },
   {
    "id": "T17Q06",
    "type": "multiple",
-   "question": "[Topic 17 · Q6] A Bitcoin transaction is valid if:",
+   "question": "[Topic 17 · Q6] A Bitcoin transaction is valid if (select all that apply):",
    "options": [
     "The transaction is published",
     "The signed hash value of the transaction is published",
@@ -1464,13 +1567,15 @@
     "The transaction is published",
     "The signed hash value of the transaction is published",
     "The hash value includes the recipient's public key"
-   ]
+   ],
+   "explanation": "一笔 Bitcoin 交易有效的条件：交易被 published（广播发布）、signed hash value of the transaction 被发布、hash value 包含 recipient's public key（收款人公钥/公钥哈希，锁定输出归属）。不是“未被删除”“全网在线”“包含发送方公钥”“交易加密”或“发送方验证所有历史交易”。"
   },
   {
    "id": "T17Q07",
    "type": "fill",
    "question": "[Topic 17 · Q7] Searching for proof of work in the Bitcoin blockchain is informally referred to as: ____",
-   "answer": "Mining"
+   "answer": "Mining",
+   "explanation": "在 Bitcoin 区块链中寻找满足难度目标的 proof of work（工作量证明）哈希，俗称 Mining（挖矿）。"
   },
   {
    "id": "T17Q08",
@@ -1484,7 +1589,8 @@
     "Block rewards",
     "The price of Bitcoin"
    ],
-   "answer": "Proof of work"
+   "answer": "Proof of work",
+   "explanation": "保持区块链长期一致性（不易分叉/改写）的要求是 Proof of work（工作量证明，PoW）：最长/累计工作量最大的链获胜，攻击者需掌握大量算力才能改写历史。公钥加密与数字签名保证所有权与不可伪造，不保证共识一致性；partition tolerance、永久连接、区块奖励、比特币价格都不是一致性机制。"
   }
  ]
 }
