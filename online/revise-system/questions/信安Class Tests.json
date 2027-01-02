@@ -1,0 +1,1490 @@
+{
+ "questions": [
+  {
+   "id": "T02Q01a",
+   "type": "fill",
+   "question": "[Topic 2 · Q1a] Matching — Asset: ____",
+   "answer": "Patient records"
+  },
+  {
+   "id": "T02Q01b",
+   "type": "fill",
+   "question": "[Topic 2 · Q1b] Matching — Threat: ____",
+   "answer": "Ransomware"
+  },
+  {
+   "id": "T02Q01c",
+   "type": "fill",
+   "question": "[Topic 2 · Q1c] Matching — Threat Agent: ____",
+   "answer": "Criminal organisation"
+  },
+  {
+   "id": "T02Q01d",
+   "type": "fill",
+   "question": "[Topic 2 · Q1d] Matching — Vulnerability: ____",
+   "answer": "Bug in outdated operating system"
+  },
+  {
+   "id": "T02Q01e",
+   "type": "fill",
+   "question": "[Topic 2 · Q1e] Matching — Countermeasure: ____",
+   "answer": "Update operating system"
+  },
+  {
+   "id": "T02Q02",
+   "type": "multiple",
+   "question": "[Topic 2 · Q2] Ways to view information security:",
+   "options": [
+    "Risk mitigation",
+    "Policy compliance",
+    "Intended environment",
+    "Risk assessment"
+   ],
+   "answer": [
+    "Risk mitigation",
+    "Policy compliance"
+   ]
+  },
+  {
+   "id": "T02Q03",
+   "type": "single",
+   "question": "[Topic 2 · Q3] Some of the threat agents in information security:",
+   "options": [
+    "Competitors, nation states and script kiddies",
+    "Pickpockets, fraudsters and dictators",
+    "Friends' photos, family recipes and personal data",
+    "Earthquakes, accidents and war"
+   ],
+   "answer": "Competitors, nation states and script kiddies"
+  },
+  {
+   "id": "T02Q04",
+   "type": "single",
+   "question": "[Topic 2 · Q4] What is the risk associated with a vulnerability that has a probability of occurrence of once every four years and an impact cost of £100,000?",
+   "answer": "£25,000/year",
+   "explanation": "风险 = 发生概率 × 影响 = (1/4) × £100,000 = £25,000/year。",
+   "options": [
+    "£25/year",
+    "£75,000/year",
+    "£25,000/year",
+    "£100,000/year"
+   ]
+  },
+  {
+   "id": "T02Q05",
+   "type": "multiple",
+   "question": "[Topic 2 · Q5] Types of security breaches:",
+   "options": [
+    "National",
+    "Institutional",
+    "Planetary",
+    "Military"
+   ],
+   "answer": [
+    "National",
+    "Institutional"
+   ]
+  },
+  {
+   "id": "T02Q06",
+   "type": "single",
+   "question": "[Topic 2 · Q6] What's the meaning of correctness in policy compliance?",
+   "answer": "The system implementation meets the specification",
+   "options": [
+    "The system formalisation meets the verification",
+    "The system implementation meets the specification",
+    "The system authentication meets the formalisation",
+    "The system specification meets the implementation"
+   ]
+  },
+  {
+   "id": "T02Q07",
+   "type": "single",
+   "question": "[Topic 2 · Q7] What's the difference between cybersecurity and information security?",
+   "options": [
+    "Information security is a form of cybersecurity",
+    "The former is about information systems and the latter about information in general",
+    "The former is about cybernetics and the latter about information",
+    "They are synonyms"
+   ],
+   "answer": "The former is about information systems and the latter about information in general"
+  },
+  {
+   "id": "T02Q08",
+   "type": "single",
+   "question": "[Topic 2 · Q8] The CIA properties of information security are:",
+   "answer": "Confidentiality, Integrity, Availability",
+   "options": [
+    "Countermeasures, Impact, Attack",
+    "Confidentiality, Integrity, Availability",
+    "Confidentiality, Information, Availability",
+    "Confidentiality, Integrity, Authenticity"
+   ]
+  },
+  {
+   "id": "T02Q09",
+   "type": "multiple",
+   "question": "[Topic 2 · Q9] Negative consequences for the attacked companies:",
+   "options": [
+    "Reputation",
+    "Direct costs",
+    "Identity theft",
+    "International sanctions"
+   ],
+   "answer": [
+    "Reputation",
+    "Direct costs"
+   ]
+  },
+  {
+   "id": "T02Q10",
+   "type": "single",
+   "question": "[Topic 2 · Q10] The potential cause of an unwanted event that may harm assets is called:",
+   "options": [
+    "Threat",
+    "Vulnerability",
+    "Risk",
+    "Attack"
+   ],
+   "answer": "Threat"
+  },
+  {
+   "id": "T02Q11",
+   "type": "single",
+   "question": "[Topic 2 · Q11] Most often, ransomware attackers demand payment in Bitcoin.",
+   "answer": "True",
+   "options": [
+    "True",
+    "False"
+   ]
+  },
+  {
+   "id": "T03Q01",
+   "type": "multiple",
+   "question": "[Topic 3 · Q1] In a secure encryption scheme, an attacker should never learn:",
+   "options": [
+    "Plaintext message",
+    "The key",
+    "Ciphertext message",
+    "Email address"
+   ],
+   "answer": [
+    "Plaintext message",
+    "The key"
+   ]
+  },
+  {
+   "id": "T03Q02",
+   "type": "single",
+   "question": "[Topic 3 · Q2] What's the size of the key space in the Shift Cipher for the English alphabet?",
+   "answer": "26",
+   "options": [
+    "26",
+    "26!",
+    "100 septillion",
+    "3"
+   ]
+  },
+  {
+   "id": "T03Q03",
+   "type": "single",
+   "question": "[Topic 3 · Q3] What is the formal definition of an encryption scheme?",
+   "answer": "Algorithms Enc and Dec so that Enc: K x M -> C and Dec: K x C -> M",
+   "options": [
+    "A plaintext m in M, a ciphertext c in C, and a key k in K",
+    "Dec(k,Enc(k,m))=m",
+    "Algorithms Enc and Dec so that Enc: K x C -> M and Dec: K x M -> C",
+    "Algorithms Enc and Dec so that Enc: K x M -> C and Dec: K x C -> M"
+   ]
+  },
+  {
+   "id": "T03Q04",
+   "type": "single",
+   "question": "[Topic 3 · Q4] What's the correctness condition of an encryption scheme?",
+   "answer": "Dec(k,Enc(k,m)) = m",
+   "options": [
+    "Dec(k,Enc(k,m)) = m",
+    "Enc(k,Dec(k,m)) = c",
+    "Dec(m,Enc(c,k)) = k",
+    "Enc(k,(Dec(k,m))) = c"
+   ]
+  },
+  {
+   "id": "T03Q05",
+   "type": "single",
+   "question": "[Topic 3 · Q5] What's the only secret in a cipher that follows Kerckhoffs' Principle?",
+   "answer": "The key k",
+   "options": [
+    "The decryption algorithm Dec",
+    "The plaintext message m",
+    "The ciphertext message c",
+    "The key k"
+   ]
+  },
+  {
+   "id": "T03Q06",
+   "type": "single",
+   "question": "[Topic 3 · Q6] The property of a cipher for which the adversary's uncertainty about a plaintext message m is the same before and after observing the ciphertext Enc(k,m):",
+   "options": [
+    "Perfect Strangers",
+    "Information Entropy",
+    "Confidentiality",
+    "Perfect Secrecy"
+   ],
+   "answer": "Perfect Secrecy"
+  },
+  {
+   "id": "T03Q07",
+   "type": "single",
+   "question": "[Topic 3 · Q7] What's the result of (k xor (k xor m)), for k and m strings of bits of length t?",
+   "answer": "m",
+   "options": [
+    "m",
+    "k",
+    "0",
+    "t"
+   ]
+  },
+  {
+   "id": "T03Q08",
+   "type": "single",
+   "question": "[Topic 3 · Q8] What's the result of reusing key k in (Enc(k,m1) xor Enc(k,m2)), if Enc(k,m) = k xor m?",
+   "answer": "m1 xor m2",
+   "options": [
+    "m1",
+    "m2",
+    "k xor m1",
+    "m1 xor m2"
+   ]
+  },
+  {
+   "id": "T03Q09",
+   "type": "single",
+   "question": "[Topic 3 · Q9] The model for a computationally bounded adversary:",
+   "options": [
+    "A poly-time Turing Machine",
+    "A quantum computer",
+    "A computer with limited memory",
+    "A Multivac supercomputer"
+   ],
+   "answer": "A poly-time Turing Machine"
+  },
+  {
+   "id": "T03Q10",
+   "type": "single",
+   "question": "[Topic 3 · Q10] What do we call a cipher that has indistinguishable encryptions under a chosen-plaintext attack?",
+   "answer": "CPA-secure",
+   "options": [
+    "CPA-secure",
+    "CIA-secure",
+    "Perfectly secret",
+    "Computationally bounded"
+   ]
+  },
+  {
+   "id": "T03Q11",
+   "type": "single",
+   "question": "[Topic 3 · Q11] Let the set of plaintexts M = {AAAAA, AAAAB,..., ZZZZZ} be all 5-letter strings and let the set of ciphertexts C = M be the same set. And let K be the set of keys. Which of the following ciphers could have been used to encrypt the plaintext \"HELLO\" to the ciphertext \"ALPHA\"?",
+   "options": [
+    "One-time pad with K = M",
+    "Substitution cipher where K is the set of all permutations of the letters A,..., Z",
+    "Shift cipher with K = {0,...,25}",
+    "None of these"
+   ],
+   "answer": "One-time pad with K = M"
+  },
+  {
+   "id": "T03Q12",
+   "type": "single",
+   "question": "[Topic 3 · Q12] Consider an encryption scheme that is secure against ciphertext-only attacks. What can you say about its security against other attacks?",
+   "options": [
+    "Security against ciphertext-only attacks is weaker than IND-CPA security.",
+    "The scheme is IND-CPA secure (i.e., secure against chosen plaintext attacks).",
+    "The scheme has the perfect secrecy property.",
+    "The scheme is semantically secure."
+   ],
+   "answer": "Security against ciphertext-only attacks is weaker than IND-CPA security."
+  },
+  {
+   "id": "T03Q13",
+   "type": "single",
+   "question": "[Topic 3 · Q13] What's the result of $6^{1001} \\bmod 7$?",
+   "answer": "6",
+   "options": [
+    "1001",
+    "1",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "id": "T04Q01",
+   "type": "single",
+   "question": "[Topic 4 · Q1] Why are PRNGs relevant to the one-time pad?",
+   "answer": "They can be used to \"shorten\" the password",
+   "options": [
+    "They can be used to \"shorten\" the password",
+    "They can be used to \"shorten\" the ciphertext",
+    "They can be used to \"shorten\" the plaintext",
+    "They can be used to make it more \"secure\""
+   ]
+  },
+  {
+   "id": "T04Q02",
+   "type": "multiple",
+   "question": "[Topic 4 · Q2] Why is RC4 no longer recommended for use:",
+   "options": [
+    "Because some bytes of the output are biased.",
+    "Because the first few bytes of output sometimes leak information about the key.",
+    "Because the last few bytes of output sometimes leak information about the key.",
+    "Because Mozilla and Microsoft recommended not using it."
+   ],
+   "answer": [
+    "Because some bytes of the output are biased.",
+    "Because the first few bytes of output sometimes leak information about the key."
+   ]
+  },
+  {
+   "id": "T04Q03",
+   "type": "single",
+   "question": "[Topic 4 · Q3] A caveat of stream ciphers when encrypting multiple messages:",
+   "options": [
+    "You must not reuse the seeds",
+    "They are inefficient",
+    "They are too complex",
+    "They must not be used"
+   ],
+   "answer": "You must not reuse the seeds"
+  },
+  {
+   "id": "T04Q04",
+   "type": "single",
+   "question": "[Topic 4 · Q4] Which security properties is a stream cipher able to provide if used correctly?",
+   "options": [
+    "Confidentiality",
+    "Message Integrity",
+    "Sender Authenticity",
+    "Non-repudiation"
+   ],
+   "answer": "Confidentiality"
+  },
+  {
+   "id": "T05Q01a",
+   "type": "fill",
+   "question": "[Topic 5 · Q1a] Matching — Pseudo-random generators: ____",
+   "answer": "Stream ciphers"
+  },
+  {
+   "id": "T05Q01b",
+   "type": "fill",
+   "question": "[Topic 5 · Q1b] Matching — Pseudo-random permutations: ____",
+   "answer": "Block ciphers"
+  },
+  {
+   "id": "T05Q02",
+   "type": "multiple",
+   "question": "[Topic 5 · Q2] Which of the following are well-known block ciphers (select all that apply)?",
+   "options": [
+    "RC4",
+    "DES",
+    "AES",
+    "CIA"
+   ],
+   "answer": [
+    "DES",
+    "AES"
+   ]
+  },
+  {
+   "id": "T05Q03",
+   "type": "single",
+   "question": "[Topic 5 · Q3] Why is DES considered broken?",
+   "options": [
+    "Short key",
+    "Theoretically flawed",
+    "Design flaw",
+    "Reused keys"
+   ],
+   "answer": "Short key"
+  },
+  {
+   "id": "T05Q04",
+   "type": "multiple",
+   "question": "[Topic 5 · Q4] Block cipher modes of operation:",
+   "options": [
+    "Electronic Codebook (ECB)",
+    "Cipher-Block Chaining (CBC)",
+    "Counter (CTR)",
+    "Output Feedback (OFB)"
+   ],
+   "answer": [
+    "Electronic Codebook (ECB)",
+    "Cipher-Block Chaining (CBC)",
+    "Counter (CTR)",
+    "Output Feedback (OFB)"
+   ],
+   "explanation": "PDF 只列出正确选项，未列出干扰项。"
+  },
+  {
+   "id": "T05Q05",
+   "type": "single",
+   "question": "[Topic 5 · Q5] Why should block ciphers not be used in ECB mode?",
+   "options": [
+    "Because it is not secure enough",
+    "Because it is too inefficient",
+    "Because it is too complex",
+    "Because it does not work with multiple messages"
+   ],
+   "answer": "Because it is not secure enough"
+  },
+  {
+   "id": "T05Q06",
+   "type": "single",
+   "question": "[Topic 5 · Q6] Which of the following is NOT a property of the CBC mode for block ciphers?",
+   "options": [
+    "Encryption can be parallelized",
+    "Decryption can be parallelized",
+    "Changes in plaintext require full recomputation",
+    "Errors in a block only affect that block and the next"
+   ],
+   "answer": "Encryption can be parallelized"
+  },
+  {
+   "id": "T05Q07",
+   "type": "multiple",
+   "question": "[Topic 5 · Q7] Which of the following are properties of the CTR mode for block ciphers?",
+   "options": [
+    "Encryption can be parallelized",
+    "Decryption can be parallelized",
+    "Changes in plaintext require full recomputation",
+    "Errors in a block only affect that block and the next"
+   ],
+   "answer": [
+    "Encryption can be parallelized",
+    "Decryption can be parallelized"
+   ]
+  },
+  {
+   "id": "T05Q08",
+   "type": "single",
+   "question": "[Topic 5 · Q8] What was the standard that replaced DES?",
+   "options": [
+    "AES",
+    "CIA",
+    "DEC",
+    "CR4"
+   ],
+   "answer": "AES"
+  },
+  {
+   "id": "T06Q01",
+   "type": "single",
+   "question": "[Topic 6 · Q1] What's another name for a hash function?",
+   "options": [
+    "Message digest",
+    "Message encrypt",
+    "Message authentication",
+    "Message encode"
+   ],
+   "answer": "Message digest"
+  },
+  {
+   "id": "T06Q02",
+   "type": "multiple",
+   "question": "[Topic 6 · Q2] Hash functions are used in:",
+   "options": [
+    "Encryption schemes",
+    "Digital signatures",
+    "Password databases",
+    "Digital XORs"
+   ],
+   "answer": [
+    "Encryption schemes",
+    "Digital signatures",
+    "Password databases"
+   ]
+  },
+  {
+   "id": "T06Q03",
+   "type": "multiple",
+   "question": "[Topic 6 · Q3] Which of the following are NOT properties of hash functions?",
+   "options": [
+    "Postimage resistant",
+    "Collusion resistant",
+    "Collision resistant",
+    "Preimage resistant"
+   ],
+   "answer": [
+    "Postimage resistant",
+    "Collusion resistant"
+   ],
+   "explanation": "题目问的是 NOT properties；PDF 将 Postimage resistant 与 Collusion resistant（原文拼写）标为正确。"
+  },
+  {
+   "id": "T06Q04",
+   "type": "multiple",
+   "question": "[Topic 6 · Q4] Which of the following hash functions are considered broken?",
+   "options": [
+    "MD5",
+    "SHA1",
+    "MP3",
+    "SHA3"
+   ],
+   "answer": [
+    "MD5",
+    "SHA1"
+   ]
+  },
+  {
+   "id": "T06Q05",
+   "type": "single",
+   "question": "[Topic 6 · Q5] What does MD5 stand for?",
+   "options": [
+    "Message-Digest Algorithm 5",
+    "Message-Decrypt Algorithm 5",
+    "Manfred-Diffie Algorithm 5",
+    "Message-Digest Advanced 5"
+   ],
+   "answer": "Message-Digest Algorithm 5"
+  },
+  {
+   "id": "T06Q06",
+   "type": "single",
+   "question": "[Topic 6 · Q6] The ciphertext c is the result of an AES encryption of one of two possible 128-bit messages. Message 1 is the all 0 bit string and message 2 is the all 1 bit string. If the adversary does not know the randomly chosen encryption key k, can the adversary efficiently decrypt the ciphertext?",
+   "options": [
+    "No, neither for encryptions in ECB mode nor in CBC mode.",
+    "Yes, if the encryption is done in ECB mode, but not if it is done in CBC mode.",
+    "Yes, if the encryption is done in CBC mode, but not if it is done in ECB mode.",
+    "Yes, for encryptions in both ECB mode and CBC mode."
+   ],
+   "answer": "No, neither for encryptions in ECB mode nor in CBC mode."
+  },
+  {
+   "id": "T06Q07",
+   "type": "single",
+   "question": "[Topic 6 · Q7] A hash function used to protect passwords in a password database must be:",
+   "options": [
+    "pre-image resistant",
+    "collision resistant",
+    "second-preimage resistant",
+    "fast"
+   ],
+   "answer": "pre-image resistant"
+  },
+  {
+   "id": "T07Q01",
+   "type": "multiple",
+   "question": "[Topic 7 · Q1] Methods to keep passwords safe:",
+   "options": [
+    "Using a hardware security module",
+    "Hashing the passwords",
+    "Storing plaintext passwords",
+    "Keeping the passwords in the cloud"
+   ],
+   "answer": [
+    "Using a hardware security module",
+    "Hashing the passwords"
+   ]
+  },
+  {
+   "id": "T07Q02",
+   "type": "single",
+   "question": "[Topic 7 · Q2] Why are hashed passwords still unsafe for database leaks?",
+   "options": [
+    "Because of reverse lookup table attacks",
+    "Because of active adversary attacks",
+    "Because of chosen plaintext attacks",
+    "Because of collision attacks"
+   ],
+   "answer": "Because of reverse lookup table attacks"
+  },
+  {
+   "id": "T07Q03",
+   "type": "multiple",
+   "question": "[Topic 7 · Q3] How to make password hashing more secure:",
+   "options": [
+    "Using a large salt",
+    "Using an inefficient hash function",
+    "Using a small salt",
+    "Using an efficient hash function"
+   ],
+   "answer": [
+    "Using a large salt",
+    "Using an inefficient hash function"
+   ]
+  },
+  {
+   "id": "T08Q01",
+   "type": "single",
+   "question": "[Topic 8 · Q1] Which of the CIA properties below is most relevant to message authentication?",
+   "options": [
+    "Integrity",
+    "Confidentiality",
+    "Availability",
+    "All of these"
+   ],
+   "answer": "Integrity"
+  },
+  {
+   "id": "T08Q02",
+   "type": "single",
+   "question": "[Topic 8 · Q2] What is a message authentication code (MAC) scheme?",
+   "options": [
+    "A pair of tagging and verification algorithms",
+    "A pair of typing and verification algorithms",
+    "A pair of tagging and validation algorithms",
+    "A pair of typing and validation algorithms"
+   ],
+   "answer": "A pair of tagging and verification algorithms"
+  },
+  {
+   "id": "T08Q03",
+   "type": "single",
+   "question": "[Topic 8 · Q3] How does the adversary break the scheme in the MAC security game?",
+   "options": [
+    "By giving an unseen pair of plaintext m and tag t, such that vrfy(m,t)=true",
+    "By giving an unseen pair of plaintext m and key k, such that dec(enc(m,k))=m",
+    "By giving an unseen pair of plaintext m and ciphertext c, such that dec(c)=enc(m)",
+    "By giving an unseen pair of tag t and key k, such that vrfy(k,t)=true"
+   ],
+   "answer": "By giving an unseen pair of plaintext m and tag t, such that vrfy(m,t)=true"
+  },
+  {
+   "id": "T08Q04",
+   "type": "multiple",
+   "question": "[Topic 8 · Q4] What can be used to construct MACs?",
+   "options": [
+    "Block ciphers",
+    "Cryptographic hash functions",
+    "Pseudo-random permutations",
+    "Shift ciphers"
+   ],
+   "answer": [
+    "Block ciphers",
+    "Cryptographic hash functions",
+    "Pseudo-random permutations"
+   ]
+  },
+  {
+   "id": "T08Q05",
+   "type": "single",
+   "question": "[Topic 8 · Q5] What is the strongest approach for ensuring confidentiality and integrity?",
+   "options": [
+    "Encrypt then MAC",
+    "Encrypt and MAC",
+    "Mac then encrypt",
+    "They are all equally strong"
+   ],
+   "answer": "Encrypt then MAC"
+  },
+  {
+   "id": "T09Q01",
+   "type": "multiple",
+   "question": "[Topic 9 · Q1] Common computer system vulnerabilities:",
+   "options": [
+    "Social engineering",
+    "Physical access to systems",
+    "Application vulnerabilities",
+    "Broken cryptographic primitives"
+   ],
+   "answer": [
+    "Social engineering",
+    "Physical access to systems",
+    "Application vulnerabilities",
+    "Broken cryptographic primitives"
+   ],
+   "explanation": "PDF 只列出正确选项，未列出干扰项。"
+  },
+  {
+   "id": "T09Q02",
+   "type": "multiple",
+   "question": "[Topic 9 · Q2] Which of the following are in OWASP Top 10 most critical Web Application security risks?",
+   "options": [
+    "Injection",
+    "Sensitive data leak",
+    "Security breach",
+    "Inadequate hardware"
+   ],
+   "answer": [
+    "Injection",
+    "Sensitive data leak"
+   ]
+  },
+  {
+   "id": "T09Q03",
+   "type": "single",
+   "question": "[Topic 9 · Q3] SQL injection is used for:",
+   "options": [
+    "Steal database content",
+    "Access network traffic",
+    "Control application code",
+    "Steal data from the browser"
+   ],
+   "answer": "Steal database content"
+  },
+  {
+   "id": "T09Q04",
+   "type": "multiple",
+   "question": "[Topic 9 · Q4] The goals of XSS:",
+   "options": [
+    "Store malicious code in the client",
+    "Store malicious code in the server",
+    "Run malicious code on the client",
+    "Run malicious code on the server"
+   ],
+   "answer": [
+    "Store malicious code in the client",
+    "Store malicious code in the server",
+    "Run malicious code on the client"
+   ]
+  },
+  {
+   "id": "T09Q05",
+   "type": "single",
+   "question": "[Topic 9 · Q5] A defence against XSS is:",
+   "options": [
+    "Context-sensitive output encoding",
+    "Cipher-sensitive output encoding",
+    "Context-sensitive output encryption",
+    "Context-secure input encoding"
+   ],
+   "answer": "Context-sensitive output encoding"
+  },
+  {
+   "id": "T09Q06",
+   "type": "single",
+   "question": "[Topic 9 · Q6] The location where cross-site request forgery (CSRF) starts:",
+   "options": [
+    "In the victim's browser",
+    "In the web server",
+    "In the attacker's browser",
+    "In a third-party server"
+   ],
+   "answer": "In the victim's browser"
+  },
+  {
+   "id": "T09Q07",
+   "type": "single",
+   "question": "[Topic 9 · Q7] How to protect against active data upload attacks:",
+   "options": [
+    "Create unpredictable file names",
+    "Delete all user uploads",
+    "Prevent any user uploads",
+    "Check user uploads for viruses"
+   ],
+   "answer": "Create unpredictable file names"
+  },
+  {
+   "id": "T09Q08",
+   "type": "multiple",
+   "question": "[Topic 9 · Q8] Denial of Service (DoS) attacks:",
+   "options": [
+    "Break the service",
+    "Starve the service",
+    "Block the service",
+    "Open the service"
+   ],
+   "answer": [
+    "Break the service",
+    "Starve the service"
+   ]
+  },
+  {
+   "id": "T09Q09",
+   "type": "single",
+   "question": "[Topic 9 · Q9] Consider the following protocol to access an IoT device with your smartphone. The device has a serial number s that is also stored on the smartphone. The device and smartphone also share a 256-bit secret k and each stores a counter c.\n(1) The device sends out a message with its serial number s.\n(2) When the smartphone receives the message s, it authenticates itself to the device by sending sha-256(k,c+1) and then storing the counter c+1.\n(3) When the device receives a hash value h, it compares h to the values sha256(k,c+1), sha256(k,c+2), and sha256(k,c+3). If the received hash matches one of these three hash values, the device unlocks and increases the counter c to the appropriate value. Otherwise, it sends an error message, but does not increase its counter c.\nWhich of the following statements is true of this protocol?",
+   "options": [
+    "The protocol is vulnerable to DoS attacks.",
+    "The protocol is secure.",
+    "The protocol is vulnerable to active data upload attacks.",
+    "The protocol is vulnerable to injection attacks."
+   ],
+   "answer": "The protocol is vulnerable to DoS attacks."
+  },
+  {
+   "id": "T09Q10",
+   "type": "single",
+   "question": "[Topic 9 · Q10] The measure that developers or users could take to mitigate CSRF attacks:",
+   "options": [
+    "Use unpredictable tokens in the URL.",
+    "Use strong passwords.",
+    "Use a secure encoding library.",
+    "Use whitelists."
+   ],
+   "answer": "Use unpredictable tokens in the URL."
+  },
+  {
+   "id": "T09Q11",
+   "type": "multiple",
+   "question": "[Topic 9 · Q11] Measures that are defences against client or server-side XSS attacks:",
+   "options": [
+    "Use a secure encoding library.",
+    "Validate inputs.",
+    "Use two-factor authentication.",
+    "Run security-critical sessions in a separate browser."
+   ],
+   "answer": [
+    "Use a secure encoding library.",
+    "Validate inputs."
+   ]
+  },
+  {
+   "id": "T10Q01",
+   "type": "multiple",
+   "question": "[Topic 10 · Q1] Candidates of one-way functions:",
+   "options": [
+    "Pre-image resistant hash functions",
+    "Multiplication of two large prime numbers",
+    "Discrete exponentiation",
+    "Multiplication of two large modular numbers"
+   ],
+   "answer": [
+    "Pre-image resistant hash functions",
+    "Multiplication of two large prime numbers",
+    "Discrete exponentiation"
+   ]
+  },
+  {
+   "id": "T10Q02",
+   "type": "single",
+   "question": "[Topic 10 · Q2] What are G and g in the Diffie-Hellman Key Exchange?",
+   "answer": "G is a group and g a generator of G",
+   "options": [
+    "G is a group and g a generator of G",
+    "g is a group and G a generator of g",
+    "G and g are both groups",
+    "G and g are both generators"
+   ]
+  },
+  {
+   "id": "T10Q03",
+   "type": "single",
+   "question": "[Topic 10 · Q3] What does Eve NOT know in the Diffie-Hellman Key Exchange?",
+   "answer": "$g^{ab}$",
+   "options": [
+    "G",
+    "g",
+    "$g^a$",
+    "$g^{ab}$"
+   ]
+  },
+  {
+   "id": "T10Q04",
+   "type": "single",
+   "question": "[Topic 10 · Q4] What is the sender's public key used for in public key cryptography schemes?",
+   "answer": "Neither encryption nor decryption",
+   "options": [
+    "Encryption",
+    "Decryption",
+    "Neither encryption nor decryption",
+    "Both encryption and decryption"
+   ]
+  },
+  {
+   "id": "T10Q05",
+   "type": "single",
+   "question": "[Topic 10 · Q5] What is the sender's private key used for in public key cryptography schemes?",
+   "answer": "Neither encryption nor decryption",
+   "options": [
+    "Encryption",
+    "Decryption",
+    "Neither encryption nor decryption",
+    "Both encryption and decryption"
+   ]
+  },
+  {
+   "id": "T10Q06",
+   "type": "fill",
+   "question": "[Topic 10 · Q6] A function that is easy to compute in one direction and hard to compute in the opposite direction, but that becomes easy to compute in the opposite direction with a piece of special information is called: ____",
+   "answer": [
+    "A trapdoor/trap door function",
+    "A trapdoor function",
+    "trapdoor function",
+    "trap door function",
+    "trapdoor",
+    "trap door"
+   ]
+  },
+  {
+   "id": "T10Q07",
+   "type": "multiple",
+   "question": "[Topic 10 · Q7] Cryptosystems that are believed to be CPA-secure:",
+   "options": [
+    "RSA Encryption Standard Version 1.5",
+    "PKCS#1",
+    "Textbook RSA",
+    "Optimal Asymmetric Encryption Padding"
+   ],
+   "answer": [
+    "RSA Encryption Standard Version 1.5",
+    "PKCS#1"
+   ],
+   "explanation": "按 PDF 的答案标注：RSA Encryption Standard Version 1.5 与 PKCS#1 为正确项；OAEP 在该题被标为错误项。"
+  },
+  {
+   "id": "T10Q08",
+   "type": "single",
+   "question": "[Topic 10 · Q8] The combination of public-key and symmetric-key encryption is called:",
+   "options": [
+    "Hybrid encryption",
+    "Advanced encryption",
+    "Combined encryption",
+    "Hyper encryption"
+   ],
+   "answer": "Hybrid encryption"
+  },
+  {
+   "id": "T10Q09",
+   "type": "multiple",
+   "question": "[Topic 10 · Q9] How do ElGamal and RSA compare?",
+   "options": [
+    "They have similar security for equivalent key lengths",
+    "ElGamal is slightly less efficient",
+    "RSA is slightly less efficient",
+    "ElGamal cannot be generalised to other groups"
+   ],
+   "answer": [
+    "They have similar security for equivalent key lengths",
+    "ElGamal is slightly less efficient"
+   ]
+  },
+  {
+   "id": "T10Q10",
+   "type": "single",
+   "question": "[Topic 10 · Q10] The ciphertext c is the result of an RSA encryption of one of two distinct 512-bit messages. The adversary knows the 1024-bit public key and the two messages. The adversary does not know the private key. Can the adversary efficiently find out which of the two messages the plaintext is?",
+   "options": [
+    "Yes, if the encryption is done without padding (textbook RSA), but not if it is done with OAEP padding.",
+    "Yes, if the encryption is done with OAEP padding, but not if it is done with Textbook RSA.",
+    "Yes, for both OAEP padding and Textbook RSA.",
+    "No, neither for OAEP padding nor Textbook RSA.",
+    "It depends on the two messages."
+   ],
+   "answer": "Yes, if the encryption is done without padding (textbook RSA), but not if it is done with OAEP padding."
+  },
+  {
+   "id": "T10Q11",
+   "type": "multiple",
+   "question": "[Topic 10 · Q11] Why are RSA moduli the product of exactly two primes?",
+   "options": [
+    "RSA is insecure if the modulus is a single prime.",
+    "RSA's security is broken if the modulus can be factored.",
+    "It is easier to factor an n-bit modulus which is the product of three primes than a n-bit modulus which is the product of only two similarly sized primes.",
+    "An n-bit modulus consisting of three or more primes is more secure than an n-bit modulus of two primes.",
+    "Generating secure primes is computationally too expensive to offset the marginal security benefit of additional primes.",
+    "There are too few secure prime numbers."
+   ],
+   "answer": [
+    "RSA is insecure if the modulus is a single prime.",
+    "RSA's security is broken if the modulus can be factored.",
+    "It is easier to factor an n-bit modulus which is the product of three primes than a n-bit modulus which is the product of only two similarly sized primes."
+   ]
+  },
+  {
+   "id": "T11Q01",
+   "type": "single",
+   "question": "[Topic 11 · Q1] Which of the CIA properties do digital signatures relate to?",
+   "answer": "Integrity",
+   "options": [
+    "Confidentiality",
+    "Integrity",
+    "Availability",
+    "All of these"
+   ]
+  },
+  {
+   "id": "T11Q02",
+   "type": "single",
+   "question": "[Topic 11 · Q2] What is used to digitally sign a message with public key cryptography?",
+   "answer": "The sender's private key",
+   "options": [
+    "The sender's private key",
+    "The sender's public key",
+    "The receiver's private key",
+    "The receiver's public key"
+   ]
+  },
+  {
+   "id": "T11Q03",
+   "type": "single",
+   "question": "[Topic 11 · Q3] What is used to verify a digital signature with public key cryptography?",
+   "answer": "The sender's public key",
+   "options": [
+    "The sender's private key",
+    "The sender's public key",
+    "The receiver's private key",
+    "The receiver's public key"
+   ]
+  },
+  {
+   "id": "T11Q04",
+   "type": "single",
+   "question": "[Topic 11 · Q4] What is the property of digital signature schemes?",
+   "options": [
+    "They are publicly verifiable",
+    "They are non-transferable",
+    "They provide repudiation",
+    "All of the above"
+   ],
+   "answer": "They are publicly verifiable"
+  },
+  {
+   "id": "T11Q05",
+   "type": "single",
+   "question": "[Topic 11 · Q5] Can Textbook RSA signatures be broken?",
+   "answer": "Yes",
+   "options": [
+    "Yes",
+    "No",
+    "In theory, yes",
+    "We don't know"
+   ]
+  },
+  {
+   "id": "T11Q06",
+   "type": "fill",
+   "question": "[Topic 11 · Q6] A construction that allows for signature schemes to work on long messages is: ____",
+   "answer": [
+    "Hash and Sign.",
+    "Hash and Sign",
+    "Hash-and-Sign",
+    "Hash-and-sign"
+   ]
+  },
+  {
+   "id": "T11Q07",
+   "type": "multiple",
+   "question": "[Topic 11 · Q7] Alice and Bob trust each other. They know each other's public keys and share a secret key, known only to them. Which of the following mechanisms is sufficient (on their own) for Alice to know that a document received by email from Bob is authentic (Bob indeed sent it) and that the document was not modified?",
+   "options": [
+    "Bob signs the document with his private key. He sends the document and the signature in the email.",
+    "Bob hashes the document and encrypts the hash with a block cipher using their shared key. He sends the document and the encrypted hash.",
+    "Bob signs the document with Alice's private key. He sends the document and the signature in the email.",
+    "Bob encrypts the document with his public key. He sends the encrypted document in the email.",
+    "Bob encrypts the document with Alice's public key. He sends the encrypted document in the email.",
+    "Bob encrypts the document with their shared secret key. He sends the encrypted document in the email.",
+    "Bob encrypts the document with their shared secret key. He sends the encrypted document and a hash of the document's plaintext.",
+    "Bob encrypts the document with their shared secret key. He sends the encrypted document and a hash of the document's ciphertext."
+   ],
+   "answer": [
+    "Bob signs the document with his private key. He sends the document and the signature in the email.",
+    "Bob hashes the document and encrypts the hash with a block cipher using their shared key. He sends the document and the encrypted hash."
+   ]
+  },
+  {
+   "id": "T12Q01",
+   "type": "single",
+   "question": "[Topic 12 · Q1] How is the authenticity of public keys ensured?",
+   "options": [
+    "With public key infrastructures",
+    "With a message authentication code",
+    "With the RSA Cryptosystem",
+    "With a public key authority"
+   ],
+   "answer": "With public key infrastructures"
+  },
+  {
+   "id": "T12Q02",
+   "type": "multiple",
+   "question": "[Topic 12 · Q2] A Public Key Infrastructure is a set of policies and procedures to manage digital certificates. What does the management involve?",
+   "options": [
+    "Create",
+    "Distribute",
+    "Store",
+    "Revoke",
+    "Sign",
+    "Decrypt",
+    "Hash",
+    "Encrypt",
+    "Verify"
+   ],
+   "answer": [
+    "Create",
+    "Distribute",
+    "Store",
+    "Revoke"
+   ]
+  },
+  {
+   "id": "T12Q03",
+   "type": "single",
+   "question": "[Topic 12 · Q3] The binding of an identity and purpose to a public key is called:",
+   "options": [
+    "Digital certificate",
+    "Digital signature",
+    "Certification Authority",
+    "Public key infrastructure"
+   ],
+   "answer": "Digital certificate"
+  },
+  {
+   "id": "T12Q04",
+   "type": "multiple",
+   "question": "[Topic 12 · Q4] How can PKIs be implemented?",
+   "options": [
+    "With central authority",
+    "With blockchain",
+    "With special-purpose hardware",
+    "With symmetric key cryptography"
+   ],
+   "answer": [
+    "With central authority",
+    "With blockchain"
+   ]
+  },
+  {
+   "id": "T13Q01",
+   "type": "multiple",
+   "question": "[Topic 13 · Q1] What is a security protocol?",
+   "options": [
+    "Distributed algorithms to enable communication in distributed systems",
+    "Cryptographic mechanisms to enable secure communication in distributed systems",
+    "Digital signatures to enable secure communication in distributed systems",
+    "Cryptographic mechanisms to enable secure communication in a single computer"
+   ],
+   "answer": [
+    "Distributed algorithms to enable communication in distributed systems",
+    "Cryptographic mechanisms to enable secure communication in distributed systems"
+   ]
+  },
+  {
+   "id": "T13Q02",
+   "type": "multiple",
+   "question": "[Topic 13 · Q2] What are the security goals for a key establishment protocol?",
+   "options": [
+    "Freshness",
+    "Secrecy",
+    "Agreement",
+    "Availability"
+   ],
+   "answer": [
+    "Freshness",
+    "Secrecy",
+    "Agreement"
+   ]
+  },
+  {
+   "id": "T13Q03",
+   "type": "multiple",
+   "question": "[Topic 13 · Q3] What does it mean for agents to be honest in a security protocol?",
+   "options": [
+    "They do not deviate from the protocol specification",
+    "Their cryptographic keys have not been compromised",
+    "They know each other's public keys",
+    "They share a common cryptographic goal"
+   ],
+   "answer": [
+    "They do not deviate from the protocol specification",
+    "Their cryptographic keys have not been compromised"
+   ]
+  },
+  {
+   "id": "T13Q04",
+   "type": "single",
+   "question": "[Topic 13 · Q4] What is a nonce?",
+   "answer": "A one-time random number",
+   "options": [
+    "Any random number",
+    "A number nobody else knows",
+    "A number both parties agree on",
+    "A one-time random number"
+   ]
+  },
+  {
+   "id": "T13Q05",
+   "type": "single",
+   "question": "[Topic 13 · Q5] What type of attacks can a Dolev-Yao (or active) adversary perform?",
+   "answer": "A man-in-the-middle attack",
+   "options": [
+    "A brute force attack",
+    "A pseudo-random attack",
+    "A man-in-the-middle attack",
+    "A no-message attack"
+   ]
+  },
+  {
+   "id": "T13Q06",
+   "type": "multiple",
+   "question": "[Topic 13 · Q6] What security goals are NOT satisfied by the Diffie-Hellman Key Exchange protocol?",
+   "options": [
+    "Secrecy",
+    "Agreement",
+    "Fresh",
+    "Efficiency"
+   ],
+   "answer": [
+    "Secrecy",
+    "Agreement"
+   ]
+  },
+  {
+   "id": "T13Q07",
+   "type": "multiple",
+   "question": "[Topic 13 · Q7] Which of the following capabilities must a network adversary use in order to launch a standard man-in-the-middle attack on a security protocol?",
+   "options": [
+    "Inserting messages",
+    "Blocking messages",
+    "Eavesdropping",
+    "Control over communication network (scheduling of messages)",
+    "Compromise of long-term keys",
+    "Compromise of short-term keys",
+    "Access to out-of-band channel",
+    "Access to side-channel",
+    "Brute-force analysis"
+   ],
+   "answer": [
+    "Inserting messages",
+    "Blocking messages"
+   ]
+  },
+  {
+   "id": "T14Q01",
+   "type": "single",
+   "question": "[Topic 14 · Q1] What does SSL stand for?",
+   "options": [
+    "Secure Socket Layer",
+    "Single Security Layer",
+    "Secure System Layer",
+    "Secure System Logarithm"
+   ],
+   "answer": "Secure Socket Layer"
+  },
+  {
+   "id": "T14Q02",
+   "type": "single",
+   "question": "[Topic 14 · Q2] What does TLS stand for?",
+   "options": [
+    "Transport Layer Security",
+    "Tag Layer Security",
+    "Transport Logarithm Security",
+    "Transport Layer Socket"
+   ],
+   "answer": "Transport Layer Security"
+  },
+  {
+   "id": "T14Q03",
+   "type": "multiple",
+   "question": "[Topic 14 · Q3] Known attacks on SSL/TLS:",
+   "options": [
+    "Downgrading attacks on cipher negotiation",
+    "Attacks on padding, encryption, MACs",
+    "Exploit users",
+    "Exploit errors in the standard definition"
+   ],
+   "answer": [
+    "Downgrading attacks on cipher negotiation",
+    "Attacks on padding, encryption, MACs",
+    "Exploit users"
+   ]
+  },
+  {
+   "id": "T14Q04",
+   "type": "multiple",
+   "question": "[Topic 14 · Q4] Which of the following protective measures are necessary for a web server's TLS public key?",
+   "options": [
+    "The availability of the webserver's public key must be guaranteed.",
+    "The authenticity of the webserver's public key must be guaranteed.",
+    "The integrity of the webserver's public key must be protected.",
+    "The confidentiality of the webserver's public key must be protected."
+   ],
+   "answer": [
+    "The availability of the webserver's public key must be guaranteed.",
+    "The authenticity of the webserver's public key must be guaranteed.",
+    "The integrity of the webserver's public key must be protected."
+   ]
+  },
+  {
+   "id": "T14Q05",
+   "type": "single",
+   "question": "[Topic 14 · Q5] Suppose the TRUST-US certificate authority is compromised and issues rogue TLS certificates. Suppose further that TRUST-US's root certificates are installed in every major browser and operating system. Suppose you check that the certificate chain of your online banking session keys leads back to the root certificate of an unrelated, trustworthy certificate authority and not TRUST-US. Can you be certain that the security of your present online banking session is not affected by TRUST-US's breach?",
+   "options": [
+    "Yes. This session is not affected by the breach.",
+    "No, it cannot be certain. The breach could affect this online banking session.",
+    "The session is now vulnerable to CSRF attacks.",
+    "The online bank is now vulnerable to SQL injection attacks.",
+    "The session is now vulnerable to man-in-the middle attacks.",
+    "The session is now vulnerable to replay attacks.",
+    "The confidentiality of the webserver's public key must be protected."
+   ],
+   "answer": "Yes. This session is not affected by the breach."
+  },
+  {
+   "id": "T15Q01",
+   "type": "single",
+   "question": "[Topic 15 · Q1] How can you protect yourself and your users from phishing?",
+   "options": [
+    "Use multi-factor authentication",
+    "Prevent creation of lookalike sites or malware",
+    "Stop people from clicking on links and opening attachments",
+    "Stop people from following attacker's instructions"
+   ],
+   "answer": "Use multi-factor authentication"
+  },
+  {
+   "id": "T16Q01",
+   "type": "single",
+   "question": "[Topic 16 · Q1] Which of the following measures are used in Chaum's online eCash system to mitigate the double spending problem?",
+   "options": [
+    "The payee immediately verifies with the bank that the coin has not been spent.",
+    "The use of a distributed ledger.",
+    "The use of a blockchain.",
+    "Using a protocol that reveals the identity of the double spender.",
+    "Blind signatures.",
+    "Steganography",
+    "None of these. Double spending cannot be prevented in Chaum's online eCash system."
+   ],
+   "answer": "The payee immediately verifies with the bank that the coin has not been spent."
+  },
+  {
+   "id": "T16Q02",
+   "type": "multiple",
+   "question": "[Topic 16 · Q2] Properties of Chaum's online eCash:",
+   "options": [
+    "Anonymous",
+    "Unforgeable",
+    "Centralized",
+    "Non-divisible",
+    "Transferable",
+    "Traceable",
+    "Distributed"
+   ],
+   "answer": [
+    "Anonymous",
+    "Unforgeable",
+    "Centralized",
+    "Non-divisible"
+   ],
+   "explanation": "PDF 中该题编号也写作 1（与上一题重复），这里按出现顺序记为 Q2。"
+  },
+  {
+   "id": "T17Q01",
+   "type": "multiple",
+   "question": "[Topic 17 · Q1] Bob owns 1 Bitcoin and would like to pay Alice 0.1 Bitcoin in a simple P2PKH transaction. Alice had never owned any Bitcoin before. How is this done?",
+   "options": [
+    "Alice generates a Bitcoin address to receive the Bitcoins from Bob.",
+    "The address is an encoded double-hash of a public key.",
+    "Bob generates a Bitcoin address to send the Bitcoins to Alice.",
+    "The address is generated by the Bitcoin network.",
+    "The address is a random number (nonce).",
+    "The address is an encoded double-hash of a random nonce.",
+    "The address is an encoded double-hash of a private key."
+   ],
+   "answer": [
+    "Alice generates a Bitcoin address to receive the Bitcoins from Bob.",
+    "The address is an encoded double-hash of a public key."
+   ]
+  },
+  {
+   "id": "T17Q02",
+   "type": "multiple",
+   "question": "[Topic 17 · Q2] Bob would like to pay Alice 0.1 Bitcoin in a simple P2PKH transaction. Is it safe to transmit the address that the Bitcoin is to be paid to by email?",
+   "options": [
+    "It is not safe, an attacker could perform a man-in-the-middle attack.",
+    "The email must be encrypted.",
+    "It is not safe, an eavesdropper could steal money from an observed address.",
+    "It is not safe, an attacker could perform a replay attack.",
+    "The email must be authenticated.",
+    "It is safe."
+   ],
+   "answer": [
+    "It is not safe, an attacker could perform a man-in-the-middle attack.",
+    "The email must be encrypted."
+   ]
+  },
+  {
+   "id": "T17Q03",
+   "type": "multiple",
+   "question": "[Topic 17 · Q3] Which of the following fields occur in a Bitcoin blockchain header?",
+   "options": [
+    "Proof of work hash of previous block header",
+    "Merkle root hash",
+    "Timestamp",
+    "Difficulty/target value",
+    "Nonce",
+    "Proof of work hash of this block header",
+    "Bitcoin wallet address",
+    "Digital signature",
+    "Transactions counter",
+    "Transactions"
+   ],
+   "answer": [
+    "Proof of work hash of previous block header",
+    "Merkle root hash",
+    "Timestamp",
+    "Difficulty/target value",
+    "Nonce"
+   ]
+  },
+  {
+   "id": "T17Q04",
+   "type": "multiple",
+   "question": "[Topic 17 · Q4] Bob has received 10 Satoshi from Alice in a standard P2PKH transaction with transaction hash TXA and UTXO index number INDA. Bob then spends the 10 Satoshi by paying Carl in a P2PKH transaction (without transaction fees) with transaction hash TXB and index number INDB. What are the contents of Output fields in the transaction data for Bob's payment to Carl in terms of Alice, Bob and Carl's public and private keys, their hashes, Satoshi, transaction hashes, indexes, and signatures, whichever are relevant to this field?",
+   "options": [
+    "10 Satoshi transaction value",
+    "public key script containing the hash of Carl's public key",
+    "9 Satoshi transaction value",
+    "1 Satoshi transaction fee",
+    "public key script containing the hash of Bob's public key",
+    "public key script containing the hash of Alice's public key",
+    "signature script containing Bob's public key and signature of the transaction data generated with Bob's private key"
+   ],
+   "answer": [
+    "10 Satoshi transaction value",
+    "public key script containing the hash of Carl's public key"
+   ]
+  },
+  {
+   "id": "T17Q05",
+   "type": "multiple",
+   "question": "[Topic 17 · Q5] A number of Byzantine Generals have encircled a city. They send messengers to each other in order to decide whether to attack the city. All messengers arrive safely and truthfully report their generals' messages. However, some generals are traitors and spread misinformation. Can the honest generals reach a consensus on whether to attack the city under these circumstances?",
+   "options": [
+    "If one third or more generals are traitors, the honest generals cannot reach a consensus.",
+    "If there are 4 generals and at most one is a traitor, the honest generals can reach a consensus.",
+    "If there is at least one traitor, the Byzantine Generals cannot reach a consensus.",
+    "If one third or more generals are honest, the honest generals can reach a consensus."
+   ],
+   "answer": [
+    "If one third or more generals are traitors, the honest generals cannot reach a consensus.",
+    "If there are 4 generals and at most one is a traitor, the honest generals can reach a consensus."
+   ]
+  },
+  {
+   "id": "T17Q06",
+   "type": "multiple",
+   "question": "[Topic 17 · Q6] A Bitcoin transaction is valid if:",
+   "options": [
+    "The transaction is published",
+    "The signed hash value of the transaction is published",
+    "The hash value includes the recipient's public key",
+    "The transaction has not been deleted",
+    "The entire network is online",
+    "The hash value includes the sender's public key",
+    "The transaction is encrypted",
+    "The sender has verified all previous transactions of the coin"
+   ],
+   "answer": [
+    "The transaction is published",
+    "The signed hash value of the transaction is published",
+    "The hash value includes the recipient's public key"
+   ]
+  },
+  {
+   "id": "T17Q07",
+   "type": "fill",
+   "question": "[Topic 17 · Q7] Searching for proof of work in the Bitcoin blockchain is informally referred to as: ____",
+   "answer": "Mining"
+  },
+  {
+   "id": "T17Q08",
+   "type": "single",
+   "question": "[Topic 17 · Q8] What requirement keeps a blockchain consistent over time?",
+   "options": [
+    "Proof of work",
+    "Public key encryption and digital signatures",
+    "Partition tolerance",
+    "Permanently connected nodes",
+    "Block rewards",
+    "The price of Bitcoin"
+   ],
+   "answer": "Proof of work"
+  }
+ ]
+}
